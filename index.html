@@ -24,11 +24,19 @@
     <title>Luiz Felipe Ramos — Desenvolvedor web</title>
     <script>
       (() => {
-        const storedTheme = localStorage.getItem('portfolio-theme');
-        const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches
-          ? 'dark'
-          : 'light';
-        document.documentElement.dataset.theme = storedTheme || systemTheme;
+        try {
+          const storedTheme = localStorage.getItem('portfolio-theme');
+          const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches
+            ? 'dark'
+            : 'light';
+          const theme = storedTheme || systemTheme;
+          document.documentElement.dataset.theme = theme;
+          document
+            .querySelector('meta[name="theme-color"]')
+            ?.setAttribute('content', theme === 'dark' ? '#050507' : '#F7F7FA');
+        } catch {
+          document.documentElement.dataset.theme = 'dark';
+        }
       })();
     </script>
   </head>

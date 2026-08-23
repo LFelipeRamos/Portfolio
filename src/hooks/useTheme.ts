@@ -5,7 +5,13 @@ export type Theme = 'dark' | 'light';
 const THEME_KEY = 'portfolio-theme';
 
 function getInitialTheme(): Theme {
-  const storedTheme = window.localStorage.getItem(THEME_KEY);
+  let storedTheme: string | null = null;
+
+  try {
+    storedTheme = window.localStorage.getItem(THEME_KEY);
+  } catch {
+    // Ambientes com storage bloqueado seguem a preferência do sistema.
+  }
 
   if (storedTheme === 'dark' || storedTheme === 'light') {
     return storedTheme;
@@ -19,7 +25,16 @@ export function useTheme() {
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
-    window.localStorage.setItem(THEME_KEY, theme);
+
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute('content', theme === 'dark' ? '#050507' : '#F7F7FA');
+
+    try {
+      window.localStorage.setItem(THEME_KEY, theme);
+    } catch {
+      // A alternância continua funcionando mesmo sem persistência disponível.
+    }
   }, [theme]);
 
   return {
