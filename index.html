@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050507" />
+    <meta
+      name="description"
+      content="Portfólio público de Luiz Felipe Ramos, desenvolvedor web."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Luiz Felipe Ramos — Desenvolvedor web" />
+    <meta
+      property="og:description"
+      content="Sistemas web, dados e fundamentos construídos a partir de problemas reais."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Luiz Felipe Ramos — Desenvolvedor web" />
+    <meta
+      name="twitter:description"
+      content="Sistemas web, dados e fundamentos construídos a partir de problemas reais."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Luiz Felipe Ramos — Desenvolvedor web</title>
+    <script>
+      (() => {
+        const storedTheme = localStorage.getItem('portfolio-theme');
+        const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches
+          ? 'dark'
+          : 'light';
+        document.documentElement.dataset.theme = storedTheme || systemTheme;
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
