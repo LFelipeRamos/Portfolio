@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-08-23T06:02:41.113Z",
+  "profile": {
+    "login": "LFelipeRamos",
+    "name": "Luiz Felipe F Ramos",
+    "bio": "Web-Developer",
+    "company": "@Drafingers ",
+    "location": "Cornélio Procópio - PR/BRZ",
+    "publicRepos": 11,
+    "followers": 3,
+    "createdAt": "2023-08-16T11:58:21Z",
+    "updatedAt": "2026-08-20T23:23:55Z",
+    "htmlUrl": "https://github.com/LFelipeRamos"
+  },
+  "recurringLanguages": ["Java", "JavaScript", "PHP", "TypeScript", "SCSS", "CSS"],
+  "latestRepositories": [
+    {
+      "name": "Portfolio",
+      "description": null,
+      "htmlUrl": "https://github.com/LFelipeRamos/Portfolio",
+      "language": null,
+      "updatedAt": "2026-08-23T05:28:04Z",
+      "pushedAt": "2026-08-23T05:27:38Z"
+    },
+    {
+      "name": "Full-Stack",
+      "description": "Repositório para  as aulas de Fullstack 4/6 UTFPR",
+      "htmlUrl": "https://github.com/LFelipeRamos/Full-Stack",
+      "language": "HTML",
+      "updatedAt": "2026-08-21T00:15:08Z",
+      "pushedAt": "2026-08-21T00:14:46Z"
+    },
+    {
+      "name": "Arvore-Alunos",
+      "description": "Utilizando Arvore binária de busca para gerenciamento de alunos em CPP.",
+      "htmlUrl": "https://github.com/LFelipeRamos/Arvore-Alunos",
+      "language": "C++",
+      "updatedAt": "2026-06-26T16:18:16Z",
+      "pushedAt": "2026-06-26T16:15:11Z"
+    }
+  ],
+  "verifiedDemos": 1
+}
