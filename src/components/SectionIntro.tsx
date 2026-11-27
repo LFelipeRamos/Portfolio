@@ -1,28 +1,25 @@
 interface SectionIntroProps {
-  index: string;
-  eyebrow: string;
   title: string;
   description?: string;
-  titleId?: string;
+  sheetCode: string;
+  titleId: string;
 }
 
 export function SectionIntro({
-  index,
-  eyebrow,
   title,
   description,
+  sheetCode,
   titleId,
 }: SectionIntroProps) {
   return (
-    <div className="section-intro">
-      <div className="section-intro__index" aria-hidden="true">
-        <span>{index}</span>
-        <span className="section-intro__line" />
-      </div>
-      <div>
-        <p className="eyebrow">{eyebrow}</p>
+    <div className="section-head">
+      <div className="section-head__title-col">
         <h2 id={titleId}>{title}</h2>
-        {description && <p className="section-intro__description">{description}</p>}
+        {description ? <p className="section-head__description">{description}</p> : null}
+      </div>
+      <div className="section-head__meta" aria-hidden="true">
+        <span className="crosshair-mark" />
+        <span className="sheet-code">{sheetCode}</span>
       </div>
     </div>
   );

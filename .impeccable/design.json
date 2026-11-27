@@ -1,0 +1,697 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T16:25:00Z",
+  "title": "Design System: Luiz Felipe Ramos — Technical Specification Folio",
+  "extensions": {
+    "colorMeta": {
+      "carmine-annotation": {
+        "role": "primary",
+        "displayName": "Carmine Annotation",
+        "canonical": "oklch(46.8% 0.175 26.8)",
+        "tonalRamp": [
+          "oklch(20% 0.065 26.8)",
+          "oklch(30% 0.115 26.8)",
+          "oklch(40% 0.155 26.8)",
+          "oklch(46.8% 0.175 26.8)",
+          "oklch(58% 0.165 26.8)",
+          "oklch(70% 0.135 26.8)",
+          "oklch(83% 0.075 26.8)",
+          "oklch(94% 0.025 26.8)"
+        ]
+      },
+      "carmine-strong": {
+        "role": "primary",
+        "displayName": "Carmine Strong",
+        "canonical": "oklch(40.5% 0.152 26.8)",
+        "tonalRamp": [
+          "oklch(18% 0.055 26.8)",
+          "oklch(28% 0.105 26.8)",
+          "oklch(40.5% 0.152 26.8)",
+          "oklch(50% 0.165 26.8)",
+          "oklch(62% 0.145 26.8)",
+          "oklch(74% 0.11 26.8)",
+          "oklch(86% 0.06 26.8)",
+          "oklch(95% 0.02 26.8)"
+        ]
+      },
+      "on-carmine": {
+        "role": "primary",
+        "displayName": "On-Carmine Ink (Light)",
+        "canonical": "oklch(97.1% 0.002 247.8)",
+        "tonalRamp": [
+          "oklch(19% 0.006 247.8)",
+          "oklch(31% 0.008 247.8)",
+          "oklch(44% 0.009 247.8)",
+          "oklch(58% 0.009 247.8)",
+          "oklch(72% 0.007 247.8)",
+          "oklch(84% 0.005 247.8)",
+          "oklch(93% 0.003 247.8)",
+          "oklch(97.1% 0.002 247.8)"
+        ]
+      },
+      "carmine-soft": {
+        "role": "primary",
+        "displayName": "Carmine Soft Wash",
+        "canonical": "oklch(46.8% 0.175 26.8 / 0.075)",
+        "tonalRamp": [
+          "oklch(22% 0.05 26.8)",
+          "oklch(34% 0.08 26.8)",
+          "oklch(46% 0.11 26.8)",
+          "oklch(58% 0.1 26.8)",
+          "oklch(70% 0.08 26.8)",
+          "oklch(82% 0.055 26.8)",
+          "oklch(91% 0.03 26.8)",
+          "oklch(96% 0.015 26.8)"
+        ]
+      },
+      "carmine-border": {
+        "role": "primary",
+        "displayName": "Carmine Border",
+        "canonical": "oklch(46.8% 0.175 26.8 / 0.42)",
+        "tonalRamp": [
+          "oklch(20% 0.06 26.8)",
+          "oklch(32% 0.1 26.8)",
+          "oklch(44% 0.14 26.8)",
+          "oklch(54% 0.145 26.8)",
+          "oklch(66% 0.12 26.8)",
+          "oklch(78% 0.085 26.8)",
+          "oklch(88% 0.045 26.8)",
+          "oklch(95% 0.018 26.8)"
+        ]
+      },
+      "paper-bond": {
+        "role": "neutral",
+        "displayName": "Architectural Bond Paper",
+        "canonical": "oklch(97.1% 0.002 247.8)",
+        "tonalRamp": [
+          "oklch(19% 0.006 247.8)",
+          "oklch(31% 0.008 247.8)",
+          "oklch(44% 0.009 247.8)",
+          "oklch(58% 0.009 247.8)",
+          "oklch(72% 0.007 247.8)",
+          "oklch(84% 0.005 247.8)",
+          "oklch(93% 0.003 247.8)",
+          "oklch(97.1% 0.002 247.8)"
+        ]
+      },
+      "paper-raised": {
+        "role": "neutral",
+        "displayName": "Raised Sheet Paper",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "oklch(18% 0 0)",
+          "oklch(30% 0 0)",
+          "oklch(44% 0 0)",
+          "oklch(58% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(85% 0 0)",
+          "oklch(94% 0 0)",
+          "oklch(100% 0 0)"
+        ]
+      },
+      "paper-subtle": {
+        "role": "neutral",
+        "displayName": "Subtle Tinted Paper",
+        "canonical": "oklch(94.4% 0.005 258.3)",
+        "tonalRamp": [
+          "oklch(18% 0.006 258.3)",
+          "oklch(30% 0.008 258.3)",
+          "oklch(44% 0.01 258.3)",
+          "oklch(58% 0.01 258.3)",
+          "oklch(72% 0.008 258.3)",
+          "oklch(84% 0.007 258.3)",
+          "oklch(94.4% 0.005 258.3)",
+          "oklch(97.5% 0.002 258.3)"
+        ]
+      },
+      "paper-margin": {
+        "role": "neutral",
+        "displayName": "Witness Margin Paper",
+        "canonical": "oklch(95.6% 0.004 247.8)",
+        "tonalRamp": [
+          "oklch(18% 0.005 247.8)",
+          "oklch(30% 0.007 247.8)",
+          "oklch(44% 0.009 247.8)",
+          "oklch(58% 0.009 247.8)",
+          "oklch(72% 0.007 247.8)",
+          "oklch(84% 0.005 247.8)",
+          "oklch(95.6% 0.004 247.8)",
+          "oklch(98% 0.002 247.8)"
+        ]
+      },
+      "india-ink": {
+        "role": "neutral",
+        "displayName": "India Ink",
+        "canonical": "oklch(19.6% 0.006 264.5)",
+        "tonalRamp": [
+          "oklch(15% 0.005 264.5)",
+          "oklch(19.6% 0.006 264.5)",
+          "oklch(33% 0.011 264.5)",
+          "oklch(45% 0.012 264.5)",
+          "oklch(60% 0.011 264.5)",
+          "oklch(76% 0.009 264.5)",
+          "oklch(89% 0.005 264.5)",
+          "oklch(96% 0.002 264.5)"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "oklch(34.1% 0.014 264.2)",
+        "tonalRamp": [
+          "oklch(17% 0.007 264.2)",
+          "oklch(26% 0.011 264.2)",
+          "oklch(34.1% 0.014 264.2)",
+          "oklch(48% 0.014 264.2)",
+          "oklch(63% 0.012 264.2)",
+          "oklch(77% 0.009 264.2)",
+          "oklch(89% 0.005 264.2)",
+          "oklch(96% 0.002 264.2)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Drafting Ink",
+        "canonical": "oklch(45.3% 0.017 261.3)",
+        "tonalRamp": [
+          "oklch(18% 0.008 261.3)",
+          "oklch(29% 0.012 261.3)",
+          "oklch(45.3% 0.017 261.3)",
+          "oklch(57% 0.016 261.3)",
+          "oklch(70% 0.013 261.3)",
+          "oklch(81% 0.009 261.3)",
+          "oklch(91% 0.005 261.3)",
+          "oklch(96.5% 0.002 261.3)"
+        ]
+      },
+      "rule-fine": {
+        "role": "neutral",
+        "displayName": "Fine Rule Gray",
+        "canonical": "oklch(79.6% 0.012 259.8)",
+        "tonalRamp": [
+          "oklch(19% 0.007 259.8)",
+          "oklch(31% 0.01 259.8)",
+          "oklch(45% 0.013 259.8)",
+          "oklch(59% 0.014 259.8)",
+          "oklch(71% 0.013 259.8)",
+          "oklch(79.6% 0.012 259.8)",
+          "oklch(90% 0.006 259.8)",
+          "oklch(96.5% 0.003 259.8)"
+        ]
+      },
+      "rule-soft": {
+        "role": "neutral",
+        "displayName": "Soft Structural Rule",
+        "canonical": "oklch(19.6% 0.006 264.5 / 0.16)",
+        "tonalRamp": [
+          "oklch(18% 0.005 264.5)",
+          "oklch(30% 0.007 264.5)",
+          "oklch(44% 0.008 264.5)",
+          "oklch(58% 0.008 264.5)",
+          "oklch(72% 0.007 264.5)",
+          "oklch(84% 0.005 264.5)",
+          "oklch(92% 0.003 264.5)",
+          "oklch(97% 0.002 264.5)"
+        ]
+      },
+      "hatch-stroke": {
+        "role": "neutral",
+        "displayName": "Section Hatch Stroke",
+        "canonical": "oklch(19.6% 0.006 264.5 / 0.16)",
+        "tonalRamp": [
+          "oklch(18% 0.005 264.5)",
+          "oklch(30% 0.007 264.5)",
+          "oklch(44% 0.008 264.5)",
+          "oklch(58% 0.008 264.5)",
+          "oklch(72% 0.007 264.5)",
+          "oklch(84% 0.005 264.5)",
+          "oklch(92% 0.003 264.5)",
+          "oklch(97% 0.002 264.5)"
+        ]
+      },
+      "selection-bg": {
+        "role": "primary",
+        "displayName": "Selection Carmine Wash",
+        "canonical": "oklch(46.8% 0.175 26.8 / 0.18)",
+        "tonalRamp": [
+          "oklch(20% 0.055 26.8)",
+          "oklch(32% 0.095 26.8)",
+          "oklch(44% 0.13 26.8)",
+          "oklch(56% 0.135 26.8)",
+          "oklch(68% 0.11 26.8)",
+          "oklch(80% 0.075 26.8)",
+          "oklch(90% 0.04 26.8)",
+          "oklch(96% 0.015 26.8)"
+        ]
+      },
+      "dark-carmine": {
+        "role": "primary",
+        "displayName": "Dark-Mode Luminous Carmine",
+        "canonical": "oklch(69.5% 0.168 22.1)",
+        "tonalRamp": [
+          "oklch(20% 0.065 22.1)",
+          "oklch(32% 0.115 22.1)",
+          "oklch(45% 0.155 22.1)",
+          "oklch(58% 0.175 22.1)",
+          "oklch(69.5% 0.168 22.1)",
+          "oklch(79% 0.125 22.1)",
+          "oklch(89% 0.065 22.1)",
+          "oklch(96% 0.02 22.1)"
+        ]
+      },
+      "dark-carmine-strong": {
+        "role": "primary",
+        "displayName": "Dark-Mode Carmine Strong",
+        "canonical": "oklch(75.5% 0.15 21.8)",
+        "tonalRamp": [
+          "oklch(20% 0.06 21.8)",
+          "oklch(32% 0.105 21.8)",
+          "oklch(45% 0.145 21.8)",
+          "oklch(59% 0.165 21.8)",
+          "oklch(75.5% 0.15 21.8)",
+          "oklch(83% 0.105 21.8)",
+          "oklch(91% 0.055 21.8)",
+          "oklch(96.5% 0.018 21.8)"
+        ]
+      },
+      "dark-on-carmine": {
+        "role": "primary",
+        "displayName": "On-Carmine Ink (Dark)",
+        "canonical": "oklch(18.5% 0.014 258.4)",
+        "tonalRamp": [
+          "oklch(14% 0.011 258.4)",
+          "oklch(18.5% 0.014 258.4)",
+          "oklch(28% 0.019 258.4)",
+          "oklch(41% 0.022 258.4)",
+          "oklch(56% 0.02 258.4)",
+          "oklch(72% 0.014 258.4)",
+          "oklch(86% 0.008 258.4)",
+          "oklch(95% 0.003 258.4)"
+        ]
+      },
+      "dark-carmine-soft": {
+        "role": "primary",
+        "displayName": "Dark-Mode Carmine Wash",
+        "canonical": "oklch(69.5% 0.168 22.1 / 0.12)",
+        "tonalRamp": [
+          "oklch(19% 0.05 22.1)",
+          "oklch(31% 0.09 22.1)",
+          "oklch(44% 0.12 22.1)",
+          "oklch(57% 0.135 22.1)",
+          "oklch(69.5% 0.12 22.1)",
+          "oklch(81% 0.08 22.1)",
+          "oklch(90% 0.04 22.1)",
+          "oklch(96% 0.015 22.1)"
+        ]
+      },
+      "dark-carmine-border": {
+        "role": "primary",
+        "displayName": "Dark-Mode Carmine Border",
+        "canonical": "oklch(69.5% 0.168 22.1 / 0.52)",
+        "tonalRamp": [
+          "oklch(20% 0.06 22.1)",
+          "oklch(32% 0.105 22.1)",
+          "oklch(45% 0.14 22.1)",
+          "oklch(58% 0.16 22.1)",
+          "oklch(69.5% 0.15 22.1)",
+          "oklch(80% 0.105 22.1)",
+          "oklch(89% 0.055 22.1)",
+          "oklch(96% 0.018 22.1)"
+        ]
+      },
+      "dark-paper-slate": {
+        "role": "neutral",
+        "displayName": "Slate-Ink Drafting Surface",
+        "canonical": "oklch(18.5% 0.014 258.4)",
+        "tonalRamp": [
+          "oklch(14% 0.011 258.4)",
+          "oklch(18.5% 0.014 258.4)",
+          "oklch(28% 0.019 258.4)",
+          "oklch(41% 0.022 258.4)",
+          "oklch(56% 0.02 258.4)",
+          "oklch(72% 0.014 258.4)",
+          "oklch(86% 0.008 258.4)",
+          "oklch(95% 0.003 258.4)"
+        ]
+      },
+      "dark-paper-raised": {
+        "role": "neutral",
+        "displayName": "Dark Raised Sheet",
+        "canonical": "oklch(22.2% 0.018 258.5)",
+        "tonalRamp": [
+          "oklch(15% 0.012 258.5)",
+          "oklch(22.2% 0.018 258.5)",
+          "oklch(32% 0.022 258.5)",
+          "oklch(45% 0.023 258.5)",
+          "oklch(59% 0.02 258.5)",
+          "oklch(74% 0.014 258.5)",
+          "oklch(87% 0.008 258.5)",
+          "oklch(95.5% 0.003 258.5)"
+        ]
+      },
+      "dark-paper-subtle": {
+        "role": "neutral",
+        "displayName": "Dark Recessed Plate",
+        "canonical": "oklch(26.1% 0.023 259.6)",
+        "tonalRamp": [
+          "oklch(16% 0.014 259.6)",
+          "oklch(26.1% 0.023 259.6)",
+          "oklch(36% 0.026 259.6)",
+          "oklch(48% 0.026 259.6)",
+          "oklch(62% 0.022 259.6)",
+          "oklch(76% 0.015 259.6)",
+          "oklch(88% 0.008 259.6)",
+          "oklch(95.5% 0.003 259.6)"
+        ]
+      },
+      "dark-paper-margin": {
+        "role": "neutral",
+        "displayName": "Dark Witness Margin",
+        "canonical": "oklch(20.4% 0.016 258.5)",
+        "tonalRamp": [
+          "oklch(15% 0.012 258.5)",
+          "oklch(20.4% 0.016 258.5)",
+          "oklch(31% 0.02 258.5)",
+          "oklch(44% 0.022 258.5)",
+          "oklch(58% 0.019 258.5)",
+          "oklch(73% 0.014 258.5)",
+          "oklch(86% 0.008 258.5)",
+          "oklch(95% 0.003 258.5)"
+        ]
+      },
+      "dark-chalk-ink": {
+        "role": "neutral",
+        "displayName": "Warm Chalk Ink",
+        "canonical": "oklch(94.4% 0.012 84.6)",
+        "tonalRamp": [
+          "oklch(18% 0.008 84.6)",
+          "oklch(30% 0.012 84.6)",
+          "oklch(44% 0.015 84.6)",
+          "oklch(58% 0.016 84.6)",
+          "oklch(72% 0.015 84.6)",
+          "oklch(84% 0.014 84.6)",
+          "oklch(94.4% 0.012 84.6)",
+          "oklch(98% 0.005 84.6)"
+        ]
+      },
+      "dark-ink-secondary": {
+        "role": "neutral",
+        "displayName": "Dark Secondary Chalk",
+        "canonical": "oklch(83.6% 0.015 84.6)",
+        "tonalRamp": [
+          "oklch(18% 0.008 84.6)",
+          "oklch(30% 0.012 84.6)",
+          "oklch(44% 0.016 84.6)",
+          "oklch(58% 0.017 84.6)",
+          "oklch(71% 0.016 84.6)",
+          "oklch(83.6% 0.015 84.6)",
+          "oklch(92% 0.01 84.6)",
+          "oklch(97% 0.004 84.6)"
+        ]
+      },
+      "dark-ink-muted": {
+        "role": "neutral",
+        "displayName": "Dark Muted Drafting Chalk",
+        "canonical": "oklch(70.6% 0.013 84.6)",
+        "tonalRamp": [
+          "oklch(18% 0.007 84.6)",
+          "oklch(30% 0.01 84.6)",
+          "oklch(44% 0.013 84.6)",
+          "oklch(58% 0.014 84.6)",
+          "oklch(70.6% 0.013 84.6)",
+          "oklch(82% 0.011 84.6)",
+          "oklch(91% 0.007 84.6)",
+          "oklch(96.5% 0.003 84.6)"
+        ]
+      },
+      "dark-rule": {
+        "role": "neutral",
+        "displayName": "Dark Structural Rule",
+        "canonical": "oklch(88.6% 0.015 85.4)",
+        "tonalRamp": [
+          "oklch(18% 0.008 85.4)",
+          "oklch(30% 0.012 85.4)",
+          "oklch(44% 0.015 85.4)",
+          "oklch(58% 0.017 85.4)",
+          "oklch(72% 0.016 85.4)",
+          "oklch(88.6% 0.015 85.4)",
+          "oklch(94% 0.01 85.4)",
+          "oklch(97.5% 0.004 85.4)"
+        ]
+      },
+      "dark-rule-fine": {
+        "role": "neutral",
+        "displayName": "Dark Fine Rule",
+        "canonical": "oklch(38.4% 0.025 259.9)",
+        "tonalRamp": [
+          "oklch(17% 0.013 259.9)",
+          "oklch(27% 0.02 259.9)",
+          "oklch(38.4% 0.025 259.9)",
+          "oklch(51% 0.025 259.9)",
+          "oklch(65% 0.021 259.9)",
+          "oklch(78% 0.014 259.9)",
+          "oklch(89% 0.008 259.9)",
+          "oklch(96% 0.003 259.9)"
+        ]
+      },
+      "dark-rule-soft": {
+        "role": "neutral",
+        "displayName": "Dark Soft Rule",
+        "canonical": "oklch(94.4% 0.012 84.6 / 0.16)",
+        "tonalRamp": [
+          "oklch(18% 0.007 84.6)",
+          "oklch(30% 0.01 84.6)",
+          "oklch(44% 0.012 84.6)",
+          "oklch(58% 0.013 84.6)",
+          "oklch(72% 0.012 84.6)",
+          "oklch(84% 0.01 84.6)",
+          "oklch(92% 0.007 84.6)",
+          "oklch(97% 0.003 84.6)"
+        ]
+      },
+      "dark-hatch-stroke": {
+        "role": "neutral",
+        "displayName": "Dark Section Hatch Stroke",
+        "canonical": "oklch(94.4% 0.012 84.6 / 0.18)",
+        "tonalRamp": [
+          "oklch(18% 0.007 84.6)",
+          "oklch(30% 0.01 84.6)",
+          "oklch(44% 0.012 84.6)",
+          "oklch(58% 0.013 84.6)",
+          "oklch(72% 0.012 84.6)",
+          "oklch(84% 0.01 84.6)",
+          "oklch(92% 0.007 84.6)",
+          "oklch(97% 0.003 84.6)"
+        ]
+      },
+      "dark-selection-bg": {
+        "role": "primary",
+        "displayName": "Dark Selection Wash",
+        "canonical": "oklch(69.5% 0.168 22.1 / 0.24)",
+        "tonalRamp": [
+          "oklch(20% 0.06 22.1)",
+          "oklch(32% 0.1 22.1)",
+          "oklch(45% 0.135 22.1)",
+          "oklch(58% 0.155 22.1)",
+          "oklch(69.5% 0.145 22.1)",
+          "oklch(80% 0.1 22.1)",
+          "oklch(89% 0.05 22.1)",
+          "oklch(96% 0.018 22.1)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Patent Display (Cinzel)",
+        "purpose": "Hero author display title (h1), always upright uppercase with subtle tracking and balanced line wrapping."
+      },
+      "headline": {
+        "displayName": "Section Headline (Cinzel)",
+        "purpose": "Primary sheet section headings (h2) and footer contact heading paired with inline crosshair registration marks."
+      },
+      "title": {
+        "displayName": "Plate & Dossier Title (Cinzel)",
+        "purpose": "Project plate headings, production dossier title, and stack matrix group headings."
+      },
+      "body": {
+        "displayName": "Engineering Prose (Work Sans)",
+        "purpose": "Readable Brazilian Portuguese technical narratives constrained to 54ch–62ch measure with pretty wrapping."
+      },
+      "label": {
+        "displayName": "Technical Notation (JetBrains Mono)",
+        "purpose": "Strictly for figure codes (FIG. 01–08), reference numerals, coordinates, technology tags, statuses, and SVG annotations."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-drawing",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Decelerating mechanical curve for FIG. 01 exploded/assembled SVG layers (280ms) and nav underline reveal (180ms)."
+      },
+      {
+        "name": "duration-micro",
+        "value": "140ms ease",
+        "purpose": "Crisp color and border transitions on nav links, theme toggle, assembly toggle, and numeral tabs."
+      },
+      {
+        "name": "duration-action",
+        "value": "150ms ease",
+        "purpose": "Ink-to-carmine fill transitions and 1px press response on double-ruled plate buttons."
+      },
+      {
+        "name": "duration-disclosure",
+        "value": "180ms ease",
+        "purpose": "Chevron rotation on expandable technical specification disclosure drawers."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Collapses all transition and animation durations and resets scroll-behavior to auto under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sheet-max", "value": "1440px" },
+      { "name": "rail-collapse", "value": "1180px" },
+      { "name": "tablet", "value": "1024px" },
+      { "name": "stack-collapse", "value": "900px" },
+      { "name": "mobile", "value": "820px" },
+      { "name": "compact", "value": "480px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Plate Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary double-ruled action plate in solid india ink that inverts to carmine annotation ink on hover.",
+      "html": "<button type=\"button\" class=\"ds-plate-btn ds-plate-btn--primary\"><span>Inspecionar figuras</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v15M6 13l6 6 6-6\"/></svg></button>",
+      "css": ".ds-plate-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 44px; padding: 0.65rem 1.2rem; font-family: var(--font-body, 'Work Sans', system-ui, sans-serif); font-size: 0.875rem; font-weight: 600; letter-spacing: 0.02em; text-decoration: none; cursor: pointer; border-radius: 0; border: 1.5px solid var(--rule, #141517); transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease, transform 150ms ease; } .ds-plate-btn::before { content: ''; position: absolute; inset: 3px; border: 1px solid currentColor; opacity: 0.28; pointer-events: none; } .ds-plate-btn--primary { background: var(--ink, #141517); color: var(--paper, #f5f6f7); border-color: var(--ink, #141517); } .ds-plate-btn--primary:hover { background: var(--carmine, #b31a1a); border-color: var(--carmine, #b31a1a); color: var(--on-carmine, #f5f6f7); } .ds-plate-btn:active { transform: translateY(1px); } .ds-plate-btn:focus-visible { outline: 2px solid var(--carmine, #b31a1a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Plate Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Secondary double-ruled control on raised bond paper with a subtle carmine wash and border shift on hover.",
+      "html": "<button type=\"button\" class=\"ds-plate-btn ds-plate-btn--secondary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1.5\"/><path d=\"m3 7 9 6 9-6\"/></svg><span>Contato direto</span></button>",
+      "css": ".ds-plate-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 44px; padding: 0.65rem 1.2rem; font-family: var(--font-body, 'Work Sans', system-ui, sans-serif); font-size: 0.875rem; font-weight: 600; letter-spacing: 0.02em; text-decoration: none; cursor: pointer; border-radius: 0; border: 1.5px solid var(--rule, #141517); transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease, transform 150ms ease; } .ds-plate-btn::before { content: ''; position: absolute; inset: 3px; border: 1px solid currentColor; opacity: 0.28; pointer-events: none; } .ds-plate-btn--secondary { background: var(--paper-raised, #ffffff); color: var(--ink, #141517); border-color: var(--rule, #141517); } .ds-plate-btn--secondary:hover { background: var(--carmine-soft, rgba(179, 26, 26, 0.075)); border-color: var(--carmine, #b31a1a); color: var(--carmine, #b31a1a); } .ds-plate-btn:active { transform: translateY(1px); } .ds-plate-btn:focus-visible { outline: 2px solid var(--carmine, #b31a1a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Theme Polarity Toggle",
+      "kind": "button",
+      "refersTo": "theme-toggle",
+      "description": "Sharp 44px minimum header button toggling light bond-paper and dark slate-ink drafting modes.",
+      "html": "<button type=\"button\" class=\"ds-theme-toggle\" aria-label=\"Mudar para tema escuro\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z\"/></svg><span>Escuro</span></button>",
+      "css": ".ds-theme-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-height: 44px; min-width: 44px; padding: 0 0.85rem; background: var(--paper-raised, #ffffff); color: var(--ink, #141517); border: 1.5px solid var(--rule, #141517); border-radius: 0; cursor: pointer; font-family: var(--font-body, 'Work Sans', system-ui, sans-serif); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.02em; transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease; } .ds-theme-toggle:hover { background: var(--carmine-soft, rgba(179, 26, 26, 0.075)); border-color: var(--carmine, #b31a1a); color: var(--carmine, #b31a1a); } .ds-theme-toggle:focus-visible { outline: 2px solid var(--carmine, #b31a1a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Ruled Specification Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky 3-cell architectural top bar with boxed LF monogram, uppercase scroll-spy links, and carmine underline indicator.",
+      "html": "<header class=\"ds-sheet-header\"><div class=\"ds-brand-cell\"><a class=\"ds-brand\" href=\"#top\"><span class=\"ds-brand-mark\">LF</span><span class=\"ds-brand-text\"><strong>Luiz Felipe Ramos</strong><small>Portfólio técnico</small></span></a></div><nav class=\"ds-sheet-nav\" aria-label=\"Navegação principal\"><a href=\"#projetos\" class=\"is-active\" aria-current=\"location\">Projetos</a><a href=\"#experiencia\">Trajetória</a><a href=\"#stack\">Stack</a><a href=\"#contato\">Contato</a></nav><div class=\"ds-meta-cell\"><span class=\"ds-sheet-id\">FOLHA 01 · UTFPR</span></div></header>",
+      "css": ".ds-sheet-header { display: grid; grid-template-columns: auto 1fr auto; align-items: stretch; background: var(--paper, #f5f6f7); color: var(--ink, #141517); border: 1.5px solid var(--rule, #141517); font-family: var(--font-body, 'Work Sans', system-ui, sans-serif); } .ds-brand-cell { display: flex; align-items: center; padding: 0.45rem 1.25rem; border-right: 1px solid var(--rule-fine, #b8bdc5); } .ds-brand { display: inline-flex; align-items: center; gap: 0.75rem; min-height: 44px; text-decoration: none; color: inherit; } .ds-brand-mark { display: inline-grid; place-items: center; width: 34px; height: 34px; border: 1.5px solid var(--rule, #141517); background: var(--paper-raised, #ffffff); font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; } .ds-brand-text { display: flex; flex-direction: column; line-height: 1.2; } .ds-brand-text strong { font-size: 0.94rem; font-weight: 700; } .ds-brand-text small { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; color: var(--ink-muted, #505660); } .ds-sheet-nav { display: flex; align-items: stretch; justify-content: center; gap: 0.35rem; padding: 0 1rem; } .ds-sheet-nav a { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.5rem 0.95rem; font-size: 0.88rem; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; text-decoration: none; color: var(--ink-secondary, #343840); transition: color 140ms ease; } .ds-sheet-nav a::after { content: ''; position: absolute; left: 0.75rem; right: 0.75rem; bottom: 0; height: 2.5px; background: var(--carmine, #b31a1a); transform: scaleX(0); transform-origin: center; transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-sheet-nav a:hover { color: var(--ink, #141517); } .ds-sheet-nav a.is-active { color: var(--carmine, #b31a1a); } .ds-sheet-nav a:hover::after, .ds-sheet-nav a.is-active::after { transform: scaleX(1); } .ds-sheet-nav a:focus-visible { outline: 2px solid var(--carmine, #b31a1a); outline-offset: -2px; } .ds-meta-cell { display: flex; align-items: center; padding: 0.45rem 1.25rem; border-left: 1px solid var(--rule-fine, #b8bdc5); } .ds-sheet-id { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; color: var(--ink-muted, #505660); letter-spacing: 0.05em; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Technology Stack Tag",
+      "kind": "chip",
+      "refersTo": "tag-tech",
+      "description": "Sharp 0px monospace spec chip paired with non-interactive private-code status metadata.",
+      "html": "<div class=\"ds-tags-row\"><ul class=\"ds-plate-tags\"><li>React 19</li><li>TypeScript</li><li>IndexedDB</li><li>Playwright</li></ul><span class=\"ds-private-note\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"1.5\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/></svg><span>Código privado</span></span></div>",
+      "css": ".ds-tags-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; } .ds-plate-tags { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; } .ds-plate-tags li { padding: 0.28rem 0.6rem; background: var(--paper-subtle, #ebedf0); border: 1px solid var(--rule-fine, #b8bdc5); border-radius: 0; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; font-weight: 500; color: var(--ink, #141517); } .ds-private-note { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.35rem 0.2rem; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.78rem; color: var(--ink-muted, #505660); }"
+    },
+    {
+      "name": "Project Plate Card",
+      "kind": "card",
+      "refersTo": "plate-card",
+      "description": "Numbered patent-sheet project container featuring a ruled FIG. bar, Cinzel title, expandable technical spec drawer, and sharp tags.",
+      "html": "<article class=\"ds-plate-card\"><div class=\"ds-plate-bar\"><span class=\"ds-plate-fig\">FIG. 02</span><span class=\"ds-plate-src\">dice-dragons.vercel.app</span></div><div class=\"ds-plate-body\"><div class=\"ds-plate-head\"><h3>Dice &amp; Dragons</h3><span class=\"ds-plate-status\">No ar</span></div><p class=\"ds-plate-context\">PWA offline-first · Produto próprio</p><p class=\"ds-plate-desc\">Aplicação offline-first para fichas e regras de D&amp;D 5e com catálogo em chunks versionados e suíte Vitest + Playwright.</p><details class=\"ds-spec-disclosure\"><summary><span>Especificação técnica</span><svg class=\"ds-chevron\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></summary><div class=\"ds-spec-content\"><p>Persistência local via IndexedDB com testes de regressão automatizados.</p></div></details></div></article>",
+      "css": ".ds-plate-card { display: flex; flex-direction: column; max-width: 480px; background: var(--paper-raised, #ffffff); color: var(--ink, #141517); border: 1.5px solid var(--rule, #141517); border-radius: 0; font-family: var(--font-body, 'Work Sans', system-ui, sans-serif); } .ds-plate-bar { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.55rem 0.95rem; background: var(--paper-margin, #eff1f3); border-bottom: 1px solid var(--rule-fine, #b8bdc5); font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; } .ds-plate-fig { font-weight: 600; color: var(--carmine, #b31a1a); letter-spacing: 0.05em; font-variant-numeric: tabular-nums; } .ds-plate-src { color: var(--ink-muted, #505660); } .ds-plate-body { display: flex; flex-direction: column; gap: 0.85rem; padding: 1.35rem 1.45rem 1.45rem; } .ds-plate-head { display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; } .ds-plate-head h3 { margin: 0; font-family: var(--font-display, 'Cinzel', Georgia, serif); font-size: 1.45rem; font-weight: 600; line-height: 1.18; letter-spacing: 0.015em; } .ds-plate-status { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; font-weight: 600; color: var(--carmine, #b31a1a); } .ds-plate-context { margin: -0.35rem 0 0; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.78rem; color: var(--ink-muted, #505660); } .ds-plate-desc { margin: 0; font-size: 0.95rem; line-height: 1.58; color: var(--ink-secondary, #343840); } .ds-spec-disclosure { border-top: 1px solid var(--rule-fine, #b8bdc5); border-bottom: 1px solid var(--rule-fine, #b8bdc5); background: var(--paper, #f5f6f7); } .ds-spec-disclosure summary { display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0.5rem 0.75rem; cursor: pointer; list-style: none; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.78rem; font-weight: 600; color: var(--ink, #141517); } .ds-spec-disclosure summary:hover { color: var(--carmine, #b31a1a); } .ds-spec-disclosure summary:focus-visible { outline: 2px solid var(--carmine, #b31a1a); outline-offset: -2px; } .ds-chevron { transition: transform 180ms ease; } .ds-spec-disclosure[open] .ds-chevron { transform: rotate(180deg); } .ds-spec-content { padding: 0.25rem 0.75rem 0.9rem; font-size: 0.875rem; line-height: 1.58; color: var(--ink-secondary, #343840); } .ds-spec-content p { margin: 0; }"
+    },
+    {
+      "name": "Exploded Numeral Tab Bar & Crosshair Registration",
+      "kind": "custom",
+      "refersTo": "numeral-tab",
+      "description": "Signature drafting notation combining circular crosshair sheet registration with synchronized FIG. 01 reference-numeral tabs.",
+      "html": "<div class=\"ds-patent-controls\"><div class=\"ds-reg-head\"><span class=\"ds-crosshair\" aria-hidden=\"true\"></span><span class=\"ds-sheet-code\">FIG. 01 · CAMADAS DE ATUAÇÃO</span></div><div class=\"ds-numeral-tabs\" role=\"tablist\"><button type=\"button\" role=\"tab\" aria-selected=\"true\" class=\"ds-numeral-tab is-selected\"><span class=\"ds-numeral-code\">10</span><span>Sistema Apoio</span></button><button type=\"button\" role=\"tab\" aria-selected=\"false\" class=\"ds-numeral-tab\"><span class=\"ds-numeral-code\">20</span><span>Dice &amp; Dragons</span></button><button type=\"button\" role=\"tab\" aria-selected=\"false\" class=\"ds-numeral-tab\"><span class=\"ds-numeral-code\">30</span><span>MolTox</span></button><button type=\"button\" role=\"tab\" aria-selected=\"false\" class=\"ds-numeral-tab\"><span class=\"ds-numeral-code\">40</span><span>Receitas · C</span></button></div></div>",
+      "css": ".ds-patent-controls { border: 1.5px solid var(--rule, #141517); background: var(--paper-raised, #ffffff); font-family: var(--font-body, 'Work Sans', system-ui, sans-serif); } .ds-reg-head { display: flex; align-items: center; gap: 0.65rem; padding: 0.7rem 1rem; background: var(--paper-margin, #eff1f3); border-bottom: 1px solid var(--rule-fine, #b8bdc5); } .ds-crosshair { position: relative; display: inline-block; width: 14px; height: 14px; border: 1.25px solid var(--ink-muted, #505660); border-radius: 50%; } .ds-crosshair::before, .ds-crosshair::after { content: ''; position: absolute; background: var(--ink-muted, #505660); } .ds-crosshair::before { left: 50%; top: -3px; bottom: -3px; width: 1px; transform: translateX(-50%); } .ds-crosshair::after { top: 50%; left: -3px; right: -3px; height: 1px; transform: translateY(-50%); } .ds-sheet-code { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; color: var(--ink, #141517); font-variant-numeric: tabular-nums; } .ds-numeral-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); } .ds-numeral-tab { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 0.15rem; min-height: 48px; padding: 0.55rem 0.75rem; background: var(--paper, #f5f6f7); border: 0; border-right: 1px solid var(--rule-fine, #b8bdc5); border-radius: 0; text-align: left; cursor: pointer; font-size: 0.78rem; font-weight: 600; color: var(--ink-secondary, #343840); transition: background-color 140ms ease, color 140ms ease; } .ds-numeral-tab:last-child { border-right: 0; } .ds-numeral-code { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; color: var(--ink-muted, #505660); font-variant-numeric: tabular-nums; } .ds-numeral-tab:hover { background: var(--paper-subtle, #ebedf0); color: var(--ink, #141517); } .ds-numeral-tab.is-selected { background: var(--carmine-soft, rgba(179, 26, 26, 0.075)); color: var(--carmine, #b31a1a); } .ds-numeral-tab.is-selected .ds-numeral-code { color: var(--carmine, #b31a1a); } .ds-numeral-tab:focus-visible { outline: 2px solid var(--carmine, #b31a1a); outline-offset: -2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Technical Specification Folio",
+    "overview": "This design system models a software engineer's portfolio after an archival utility patent drawing and engineering specification sheet. Every section sits inside a single continuous double-ruled folio frame where shipped software, production institutional work, and architectural schematics are cataloged as numbered figures (FIG. 01–FIG. 08) with crisp india-ink hairlines, 45° diagonal section hatching, crosshair registration marks, and selective carmine annotation ink.\n\nThe aesthetic is high-contrast, structurally disciplined, and completely flat—prioritizing legible artifacts and verifiable proof over ornamental chrome. In light mode, cool architectural bond paper pairs with dense india ink and vermilion-carmine callouts; in dark mode, the sheet inverts into a deep slate-ink drafting surface with warm chalk lettering and luminous coral-carmine annotations. Both themes are initialized before first paint via an inline anti-FOUC script and persisted under localStorage (portfolio-theme).\n\nThe system explicitly rejects dark-purple or neon developer portfolio clichés, fake macOS window chrome, decorative corner glows, ambient background grids, skill percentage bars, and inflated marketing copy.",
+    "keyCharacteristics": [
+      "Patent-sheet framing: One outer double-ruled border enclosing ruled sections, numbered plates, witness margins, and crosshair registration marks.",
+      "Single chromatic voice: Strictly monochromatic paper and ink punctuated by carmine red exclusively for active callouts, leader lines, registration emphasis, and interactive accents.",
+      "Zero-shadow flat depth: Hierarchy comes from 1px and 1.5px structural rules, four-step paper tonality, inset double-rule controls, and 45° SVG hatching—never drop shadows or blur.",
+      "Bipolar light/dark parity: Native light and dark custom-property tokens drive every HTML surface and inline SVG schematic with WCAG AA contrast across both modes.",
+      "Artifacts over chrome: Real screenshots, native vector schematics, and cross-linked code proofs lead every plate; non-clickable private-code statuses stay visually distinct from action buttons."
+    ],
+    "rules": [
+      {
+        "name": "The Carmine Annotation Rule",
+        "body": "Carmine (--carmine) acts like an engineer's red checking pencil—never as a background flood for large surfaces. Keep it restricted to active callouts, leader lines, figure numbers, focus rings, and interactive hover/selected states so its signal remains unmistakable.",
+        "section": "colors"
+      },
+      {
+        "name": "The Polarity Parity Rule",
+        "body": "Every surface, border, foreground ink, and inline SVG primitive must bind exclusively to CSS custom properties defined on [data-theme='light'] and [data-theme='dark'] (including --on-carmine for text on solid carmine fills), guaranteeing WCAG AA contrast (>=4.5:1 for normal text, >=6.28:1 on carmine fills, and >=3:1 for large text and UI boundaries) in both themes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Upright Patent Titling Rule",
+        "body": "Set all Cinzel display and headline typography strictly upright with subtle positive tracking (0.015em–0.03em); never italicize Cinzel, and never drop below weight 600 for headings.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Eyebrow Rule",
+        "body": "Section headers never stack decorative eyebrow pills or kicker labels above h2. Instead, architectural sheet codes (FIG. 02 · FIG. 05, ESPECIFICAÇÃO · HISTÓRICO, REFERÊNCIA CRUZADA) sit inline on the opposite edge beside a circular crosshair registration mark.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono-for-Metadata Rule",
+        "body": "Reserve JetBrains Mono strictly for reference numerals, figure labels, coordinates, stack tags, dates/statuses, and technical spec triggers—never for multi-sentence body paragraphs.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single Ruled Sheet Rule",
+        "body": "Never break the outer double-ruled folio frame with floating full-bleed dark bands or detached bento islands. All content belongs inside the sheet's continuous grid of structural hairlines.",
+        "section": "layout"
+      },
+      {
+        "name": "The Strict DOM-Order Rule",
+        "body": "Responsive grid reflows must never reorder interactive elements visually relative to DOM order (WCAG 2.4.3). Every interactive target must maintain at least 44×44px hit dimensions on mobile (min-height: 44px), including proof links at <=480px.",
+        "section": "layout"
+      },
+      {
+        "name": "The Zero-Shadow Rule",
+        "body": "Never add box-shadow, filter: drop-shadow(), or blurred glow behind cards, buttons, or headers. If an element needs stronger separation, step its paper token (--paper → --paper-raised) or upgrade its rule from 1px var(--rule-fine) to 1.5px var(--rule).",
+        "section": "elevation"
+      },
+      {
+        "name": "The Structural Hairline Rule",
+        "body": "Every border must justify its weight: 1.5px (--rule) for outer boundaries and interactive controls, 1px (--rule-fine) for internal dividers, and 2px (--carmine) exclusively for active diagram boxes and :focus-visible outlines.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Drafting-Square Rule",
+        "body": "Never apply rounded pill corners (8px, 12px, 9999px) to buttons, cards, or technology tags. Circular geometry (50%) is reserved exclusively for technical drafting marks: crosshairs, witness seals, callout circles, and leader dots.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do enclose every screen and section inside the double-ruled patent sheet frame (1.5px solid var(--rule) border + 1px solid var(--rule-fine) outline at 4px offset on desktop, 2px on mobile) and divide sections with continuous ink hairlines.",
+      "Do bind all HTML elements and inline SVG diagrams strictly to the :root / [data-theme='dark'] CSS custom properties so light (#f5f6f7 / #141517 / #b31a1a) and dark (#101318 / #f0ece2 / #f26b6b) modes maintain WCAG AA contrast automatically.",
+      "Do pair upright Cinzel (600) for display/headline/plate titles, Work Sans (400–700) for prose constrained to 54ch–62ch, and JetBrains Mono (500–600, tabular-nums) exclusively for figure codes, reference numerals, tags, and technical metadata.",
+      "Do keep every interactive control at >=44×44px on mobile, preserve identical DOM and visual focus order across breakpoints (WCAG 2.4.3), provide aria-live=\"polite\" feedback for dynamic readouts and clipboard copy actions, and honor prefers-reduced-motion: reduce.",
+      "Do differentiate clickable links (double-ruled plate-btn controls) from non-clickable statuses (Código privado muted mono note with lock icon), and ground every stack claim with direct anchor proof links."
+    ],
+    "donts": [
+      "Don't introduce box-shadow, blurred ambient glows, background grid slop, or dark-purple/neon accent palettes—this system communicates depth exclusively through paper tonality, ink rules, and 45° SVG hatching.",
+      "Don't round buttons, cards, or technology tags (border-radius stays 0px), and never wrap project screenshots in fake macOS traffic-light window bars.",
+      "Don't place eyebrow labels above section h2 headings, italicize Cinzel, or use JetBrains Mono for multi-sentence body copy.",
+      "Don't hard-code light-only or dark-only hex colors inside SVG schematics or bypass the shared svg-* token classes.",
+      "Don't fabricate downloadable CV buttons, skill percentage bars, synthetic metrics, or fake public repository links for private projects."
+    ]
+  }
+}

@@ -1,47 +1,52 @@
-import { Icon } from '../components/Icon';
+import { Icon, type IconName } from '../components/Icon';
 import { SectionIntro } from '../components/SectionIntro';
 import { stackGroups } from '../data/stack';
 
+const groupIcons: Record<string, IconName> = {
+  backend: 'server',
+  dados: 'database',
+  frontend: 'code',
+  infra: 'terminal',
+};
+
 export function Stack() {
   return (
-    <section
-      className="section-shell stack-section"
-      id="stack"
-      aria-labelledby="stack-title"
-    >
+    <section className="sheet-section" id="stack" aria-labelledby="stack-title">
       <SectionIntro
-        index="03"
-        eyebrow="ferramentas em uso"
         title="Stack ligada às entregas"
+        description="Em vez de barras de porcentagem, cada grupo aponta diretamente para as figuras e sistemas onde essas tecnologias estão em uso."
+        sheetCode="REFERÊNCIA CRUZADA"
         titleId="stack-title"
-        description="Tecnologias principais que uso no dia a dia da UTFPR e nos projetos desta vitrine, sempre conectadas a algo concreto."
       />
-      <div className="stack-grid">
+
+      <div className="stack-matrix">
         {stackGroups.map((group) => (
-          <article className="stack-group" key={group.label}>
-            <div className="stack-group__topline">
-              <span>{group.index}</span>
-              <Icon
-                name={
-                  group.index === '04'
-                    ? 'terminal'
-                    : group.index === '02'
-                      ? 'layers'
-                      : 'code'
-                }
-                size={18}
-              />
+          <article className="stack-cell" key={group.id}>
+            <div className="stack-cell__head">
+              <span className="stack-cell__icon">
+                <Icon name={groupIcons[group.id] ?? 'layers'} size={18} />
+              </span>
+              <h3>{group.label}</h3>
             </div>
-            <h3>{group.label}</h3>
-            <p>{group.description}</p>
-            <p className="stack-group__proof">
-              <strong>Onde uso:</strong> {group.usedIn}
-            </p>
-            <ul className="stack-list">
-              {group.technologies.map((technology) => (
-                <li key={technology}>{technology}</li>
+
+            <p className="stack-cell__desc">{group.description}</p>
+
+            <ul className="plate-tags" aria-label={`Tecnologias em ${group.label}`}>
+              {group.technologies.map((tech) => (
+                <li key={tech}>{tech}</li>
               ))}
             </ul>
+
+            <div className="stack-cell__proof">
+              <span className="stack-cell__proof-label">Onde uso:</span>
+              <div className="proof-links">
+                {group.proofLinks.map((link) => (
+                  <a key={link.label} href={link.href}>
+                    {link.label}
+                  </a>
+                ))}
+              </div>
+            </div>
           </article>
         ))}
       </div>

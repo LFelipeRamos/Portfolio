@@ -3,19 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#07070a" />
+    <meta name="theme-color" content="#f5f6f7" />
     <meta
       name="description"
-      content="Portfólio de Luiz Felipe Ramos — desenvolvedor web e estagiário em Sistemas na UTFPR. Projetos em React, TypeScript, PHP, Node.js, PostgreSQL e Docker."
+      content="Portfólio técnico de Luiz Felipe Ramos — desenvolvedor web e estagiário em Sistemas na UTFPR (DIPROSI/COGETI). Sistema Apoio em produção e aplicações em React, TypeScript, PHP, PostgreSQL e Docker."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lframosportifolio.pages.dev/" />
     <meta
       property="og:title"
       content="Luiz Felipe Ramos — Desenvolvimento Web & Sistemas"
     />
     <meta
       property="og:description"
-      content="Vitrine de projetos em desenvolvimento web, APIs, bancos de dados e visualizações interativas."
+      content="Pranchas técnicas de projetos em produção, PWAs offline-first, APIs, modelagem de dados e visualização de algoritmos."
+    />
+    <meta
+      property="og:image"
+      content="https://lframosportifolio.pages.dev/previews/dices-dragons.jpg"
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
@@ -24,10 +29,14 @@
     />
     <meta
       name="twitter:description"
-      content="Vitrine de projetos em desenvolvimento web, APIs, bancos de dados e visualizações interativas."
+      content="Pranchas técnicas de projetos em produção, PWAs offline-first, APIs, modelagem de dados e visualização de algoritmos."
+    />
+    <meta
+      name="twitter:image"
+      content="https://lframosportifolio.pages.dev/previews/dices-dragons.jpg"
     />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <title>Luiz Felipe Ramos — Desenvolvimento Web & Sistemas</title>
+    <title>Luiz Felipe Ramos — Desenvolvimento Web &amp; Sistemas</title>
     <script>
       (() => {
         try {
@@ -35,13 +44,14 @@
           const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches
             ? 'dark'
             : 'light';
-          const theme = storedTheme || systemTheme;
+          const theme =
+            storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : systemTheme;
           document.documentElement.dataset.theme = theme;
           document
             .querySelector('meta[name="theme-color"]')
-            ?.setAttribute('content', theme === 'dark' ? '#07070a' : '#f7f7fa');
+            ?.setAttribute('content', theme === 'dark' ? '#101318' : '#f5f6f7');
         } catch {
-          document.documentElement.dataset.theme = 'dark';
+          document.documentElement.dataset.theme = 'light';
         }
       })();
     </script>

@@ -5,72 +5,90 @@ const timeline = [
   {
     period: 'Atual',
     role: 'Estagiário em Desenvolvimento de Sistemas',
-    place: 'DIPROSI / COGETI · UTFPR — Campus Cornélio Procópio',
+    place: 'DIPROSI / COGETI · UTFPR Cornélio Procópio',
     description:
-      'Atuação no desenvolvimento e manutenção do Apoio, sistema institucional usado por diferentes setores da universidade. Trabalho diário com PHP, PostgreSQL e Docker, lidando com código existente, regras de negócio, investigação de problemas e evolução de funcionalidades.',
+      'Desenvolvimento e manutenção do Apoio, sistema institucional usado por diferentes setores da universidade. Rotina diária com PHP, PostgreSQL e Docker lidando com código existente, regras de negócio, depuração e evolução contínua.',
     icon: 'briefcase' as const,
   },
   {
     period: 'Em andamento',
     role: 'Tecnologia em Análise e Desenvolvimento de Sistemas',
-    place: 'UTFPR — Campus Cornélio Procópio',
+    place: 'UTFPR · Campus Cornélio Procópio',
     description:
-      'Graduação com foco em engenharia de software, estruturas de dados, bancos de dados e desenvolvimento web full-stack.',
+      'Graduação focada em engenharia de software, estruturas de dados, bancos de dados relacionais e não relacionais e desenvolvimento web full-stack.',
     icon: 'graduation' as const,
   },
   {
     period: 'Concluído',
     role: 'Técnico em Informática',
-    place: 'IFPR — Campus Jacarezinho',
+    place: 'IFPR · Campus Jacarezinho',
     description:
-      'Base prática em lógica, bancos relacionais e desenvolvimento web — origem de sistemas acadêmicos como o SGRIF.',
+      'Base prática em lógica, modelagem relacional e desenvolvimento web, origem de sistemas de domínio como o SGRIF.',
     icon: 'code' as const,
   },
 ];
 
 export function About() {
   return (
-    <section
-      className="section-shell about-section"
-      id="experiencia"
-      aria-labelledby="about-title"
-    >
+    <section className="sheet-section" id="experiencia" aria-labelledby="about-title">
       <SectionIntro
-        index="02"
-        eyebrow="trajetória"
         title="Experiência e formação"
+        description="Da manutenção diária de software institucional em produção na UTFPR à construção independente de aplicações publicadas."
+        sheetCode="ESPECIFICAÇÃO · HISTÓRICO"
         titleId="about-title"
       />
-      <div className="about-grid">
-        <div className="about-copy">
-          <p>
-            Sou graduando em ADS na UTFPR e atuo na Divisão de Projetos e Sistemas
-            (DIPROSI/COGETI), mantendo e evoluindo software institucional em produção com
-            PHP, PostgreSQL e Docker.
-          </p>
-          <p>
-            Fora do estágio, gosto de transformar ideias técnicas em aplicações que
-            qualquer pessoa consiga abrir e testar — de PWAs offline-first com suíte de
-            testes até integrações com APIs e visualizações de algoritmos.
-          </p>
-          <p>
-            Também venho explorando fluxos de trabalho assistidos por IA e infraestrutura
-            local para testar, validar e entregar software com mais consistência.
-          </p>
-        </div>
 
-        <div className="principles-list">
+      <div className="trajectory-grid">
+        <aside className="production-dossier" aria-label="Atuação em produção na UTFPR">
+          <div className="production-dossier__bar">
+            <span>SISTEMA EM PRODUÇÃO · UTFPR</span>
+            <span className="production-dossier__state">ATIVO</span>
+          </div>
+
+          <h3>Sistema Apoio (DIPROSI / COGETI)</h3>
+          <p>
+            Na Divisão de Projetos e Sistemas (DIPROSI), ligada à Coordenadoria de Gestão
+            de Tecnologia da Informação (COGETI), trabalho diretamente na evolução do{' '}
+            <strong>Apoio</strong>, software interno que atende demandas reais de vários
+            setores do campus.
+          </p>
+
+          <dl className="dossier-specs">
+            <div>
+              <dt>Stack diária</dt>
+              <dd>PHP · PostgreSQL · Docker</dd>
+            </div>
+            <div>
+              <dt>Escopo real</dt>
+              <dd>
+                Manutenção de código legado, regras de negócio, investigação de bugs e
+                evolução de módulos.
+              </dd>
+            </div>
+            <div>
+              <dt>Complemento</dt>
+              <dd>
+                Fora do estágio, transformo problemas técnicos em apps testáveis: PWAs
+                offline-first, APIs e visualização de algoritmos.
+              </dd>
+            </div>
+          </dl>
+        </aside>
+
+        <div className="timeline-ledger">
           {timeline.map((item) => (
-            <article className="principle" key={item.role}>
-              <span className="principle__icon">
-                <Icon name={item.icon} size={18} />
-              </span>
-              <div>
-                <p className="principle__meta">
-                  <span>{item.period}</span> · {item.place}
-                </p>
+            <article className="timeline-row" key={item.role}>
+              <div className="timeline-row__marker">
+                <span className="timeline-row__icon">
+                  <Icon name={item.icon} size={17} />
+                </span>
+                <span className="timeline-row__period">{item.period}</span>
+              </div>
+
+              <div className="timeline-row__content">
                 <h3>{item.role}</h3>
-                <p>{item.description}</p>
+                <p className="timeline-row__place">{item.place}</p>
+                <p className="timeline-row__desc">{item.description}</p>
               </div>
             </article>
           ))}

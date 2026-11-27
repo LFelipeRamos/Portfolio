@@ -1,13 +1,15 @@
 import type { SVGProps } from 'react';
 
 export type IconName =
-  | 'arrowUpRight'
   | 'arrowDown'
+  | 'arrowUp'
+  | 'arrowUpRight'
   | 'briefcase'
   | 'check'
+  | 'chevronDown'
   | 'code'
   | 'copy'
-  | 'external'
+  | 'database'
   | 'github'
   | 'graduation'
   | 'layers'
@@ -15,9 +17,9 @@ export type IconName =
   | 'lock'
   | 'mail'
   | 'moon'
+  | 'server'
   | 'sun'
-  | 'terminal'
-  | 'tree';
+  | 'terminal';
 
 interface IconProps extends SVGProps<SVGSVGElement> {
   name: IconName;
@@ -31,7 +33,7 @@ export function Icon({ name, size = 18, ...props }: IconProps) {
     viewBox: '0 0 24 24',
     fill: 'none',
     stroke: 'currentColor',
-    strokeWidth: 1.75,
+    strokeWidth: 1.65,
     strokeLinecap: 'round' as const,
     strokeLinejoin: 'round' as const,
     'aria-hidden': true,
@@ -40,22 +42,28 @@ export function Icon({ name, size = 18, ...props }: IconProps) {
   };
 
   switch (name) {
-    case 'arrowUpRight':
-      return (
-        <svg {...commonProps}>
-          <path d="M7 17 17 7M8 7h9v9" />
-        </svg>
-      );
     case 'arrowDown':
       return (
         <svg {...commonProps}>
           <path d="M12 4v15M6 13l6 6 6-6" />
         </svg>
       );
+    case 'arrowUp':
+      return (
+        <svg {...commonProps}>
+          <path d="M12 20V5M6 11l6-6 6 6" />
+        </svg>
+      );
+    case 'arrowUpRight':
+      return (
+        <svg {...commonProps}>
+          <path d="M7 17 17 7M8 7h9v9" />
+        </svg>
+      );
     case 'briefcase':
       return (
         <svg {...commonProps}>
-          <rect x="3" y="7" width="18" height="13" rx="2" />
+          <rect x="3" y="7" width="18" height="13" rx="1.5" />
           <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18" />
         </svg>
       );
@@ -63,6 +71,12 @@ export function Icon({ name, size = 18, ...props }: IconProps) {
       return (
         <svg {...commonProps}>
           <path d="m5 12 4 4L19 6" />
+        </svg>
+      );
+    case 'chevronDown':
+      return (
+        <svg {...commonProps}>
+          <path d="m6 9 6 6 6-6" />
         </svg>
       );
     case 'code':
@@ -74,15 +88,16 @@ export function Icon({ name, size = 18, ...props }: IconProps) {
     case 'copy':
       return (
         <svg {...commonProps}>
-          <rect x="9" y="9" width="11" height="11" rx="2" />
+          <rect x="9" y="9" width="11" height="11" rx="1.5" />
           <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
         </svg>
       );
-    case 'external':
+    case 'database':
       return (
         <svg {...commonProps}>
-          <path d="M14 5h5v5M19 5l-8 8" />
-          <path d="M18 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />
+          <ellipse cx="12" cy="5.5" rx="7.5" ry="3" />
+          <path d="M4.5 5.5v13c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3v-13" />
+          <path d="M4.5 12c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3" />
         </svg>
       );
     case 'github':
@@ -114,14 +129,14 @@ export function Icon({ name, size = 18, ...props }: IconProps) {
     case 'lock':
       return (
         <svg {...commonProps}>
-          <rect x="4" y="11" width="16" height="10" rx="2" />
+          <rect x="4" y="11" width="16" height="10" rx="1.5" />
           <path d="M8 11V7a4 4 0 0 1 8 0v4" />
         </svg>
       );
     case 'mail':
       return (
         <svg {...commonProps}>
-          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <rect x="3" y="5" width="18" height="14" rx="1.5" />
           <path d="m3 7 9 6 9-6" />
         </svg>
       );
@@ -129,6 +144,14 @@ export function Icon({ name, size = 18, ...props }: IconProps) {
       return (
         <svg {...commonProps}>
           <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z" />
+        </svg>
+      );
+    case 'server':
+      return (
+        <svg {...commonProps}>
+          <rect x="3" y="4" width="18" height="6" rx="1.2" />
+          <rect x="3" y="14" width="18" height="6" rx="1.2" />
+          <path d="M7 7h.01M7 17h.01" />
         </svg>
       );
     case 'sun':
@@ -142,15 +165,6 @@ export function Icon({ name, size = 18, ...props }: IconProps) {
       return (
         <svg {...commonProps}>
           <path d="m4 5 6 7-6 7M13 19h7" />
-        </svg>
-      );
-    case 'tree':
-      return (
-        <svg {...commonProps}>
-          <circle cx="12" cy="5" r="2" />
-          <circle cx="6" cy="18" r="2" />
-          <circle cx="18" cy="18" r="2" />
-          <path d="M12 7v5M12 12H6v4M12 12h6v4" />
         </svg>
       );
   }

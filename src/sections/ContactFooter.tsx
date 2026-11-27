@@ -4,74 +4,103 @@ import { Icon } from '../components/Icon';
 const CONTACT_EMAIL = 'lframoscontato@gmail.com';
 
 export function ContactFooter() {
-  const [copied, setCopied] = useState(false);
+  const [copyStatus, setCopyStatus] = useState<'idle' | 'copied' | 'fallback'>('idle');
 
   async function handleCopyEmail() {
     try {
       await navigator.clipboard.writeText(CONTACT_EMAIL);
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 2400);
+      setCopyStatus('copied');
+      window.setTimeout(() => setCopyStatus('idle'), 2600);
     } catch {
-      window.location.href = `mailto:${CONTACT_EMAIL}`;
+      setCopyStatus('fallback');
+      window.setTimeout(() => setCopyStatus('idle'), 4000);
     }
   }
 
   return (
-    <footer className="site-footer" id="contato">
-      <div className="section-shell">
-        <div className="contact-block">
-          <p className="eyebrow">contato direto</p>
-          <h2>Vamos conversar.</h2>
+    <footer className="sheet-footer" id="contato" aria-labelledby="contact-title">
+      <div className="contact-panel">
+        <div className="contact-panel__copy">
+          <h2 id="contact-title">Vamos conversar.</h2>
           <p>
             Aberto para falar sobre projetos, arquitetura, desenvolvimento web/backend ou
-            novas oportunidades. Os canais abaixo vão direto para mim.
+            oportunidades. Os canais abaixo vão direto para mim.
           </p>
-
-          <div className="contact-actions">
-            <a className="button button--primary" href={`mailto:${CONTACT_EMAIL}`}>
-              <Icon name="mail" size={17} />
-              Enviar e-mail
-            </a>
-            <button
-              type="button"
-              className="button button--quiet"
-              onClick={handleCopyEmail}
-            >
-              <Icon name={copied ? 'check' : 'copy'} size={17} />
-              {copied ? 'E-mail copiado' : CONTACT_EMAIL}
-            </button>
-            <a
-              className="button button--quiet"
-              href="https://www.linkedin.com/in/luizfelipefernanderamos/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Icon name="linkedin" size={17} />
-              LinkedIn
-              <Icon name="arrowUpRight" size={15} />
-            </a>
-            <a
-              className="button button--quiet"
-              href="https://github.com/LFelipeRamos"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Icon name="github" size={17} />
-              Ver perfil no GitHub
-              <Icon name="arrowUpRight" size={15} />
-            </a>
-          </div>
+          <p className="contact-panel__address">
+            E-mail direto: <strong>{CONTACT_EMAIL}</strong>
+          </p>
+          <p className="sr-only" role="status" aria-live="polite">
+            {copyStatus === 'copied'
+              ? `Endereço ${CONTACT_EMAIL} copiado para a área de transferência.`
+              : copyStatus === 'fallback'
+                ? `Não foi possível copiar automaticamente. Use ${CONTACT_EMAIL}.`
+                : ''}
+          </p>
         </div>
 
-        <div className="footer-bar">
-          <a className="footer-brand" href="#top">
-            <span>LF</span> Luiz Felipe Ramos
+        <div className="contact-panel__actions">
+          <a className="plate-btn plate-btn--primary" href={`mailto:${CONTACT_EMAIL}`}>
+            <Icon name="mail" size={16} />
+            <span>Enviar e-mail</span>
           </a>
-          <span>Cornélio Procópio, PR · React + TypeScript + Vite</span>
-          <a href="#top" className="back-to-top">
-            voltar ao topo <Icon name="arrowUpRight" size={14} />
+
+          <button
+            type="button"
+            className="plate-btn plate-btn--secondary"
+            onClick={handleCopyEmail}
+          >
+            <Icon name={copyStatus === 'copied' ? 'check' : 'copy'} size={16} />
+            <span>
+              {copyStatus === 'copied'
+                ? 'E-mail copiado'
+                : copyStatus === 'fallback'
+                  ? `Copiar manualmente: ${CONTACT_EMAIL}`
+                  : 'Copiar e-mail'}
+            </span>
+          </button>
+
+          <a
+            className="plate-btn plate-btn--secondary"
+            href="https://www.linkedin.com/in/luizfelipefernanderamos/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <Icon name="linkedin" size={16} />
+            <span>LinkedIn</span>
+            <Icon name="arrowUpRight" size={14} />
+            <span className="sr-only"> (abre em nova aba)</span>
+          </a>
+
+          <a
+            className="plate-btn plate-btn--secondary"
+            href="https://github.com/LFelipeRamos"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <Icon name="github" size={16} />
+            <span>GitHub</span>
+            <Icon name="arrowUpRight" size={14} />
+            <span className="sr-only"> (abre em nova aba)</span>
           </a>
         </div>
+      </div>
+
+      <div className="colophon-bar">
+        <a className="colophon-brand" href="#top">
+          <span className="colophon-brand__mark" aria-hidden="true">
+            LF
+          </span>
+          <span>Luiz Felipe Ramos</span>
+        </a>
+
+        <span className="colophon-meta">
+          Cornélio Procópio, PR · React 19 + TypeScript + Vite
+        </span>
+
+        <a href="#top" className="back-to-top">
+          <span>Voltar ao topo</span>
+          <Icon name="arrowUp" size={15} />
+        </a>
       </div>
     </footer>
   );

@@ -4,73 +4,84 @@ import type { Project } from '../types/project';
 
 interface ProjectCardProps {
   project: Project;
-  variant?: 'hero' | 'wide' | 'standard' | 'experiment';
+  variant: 'featured' | 'secondary';
 }
 
-export function ProjectCard({ project, variant = 'standard' }: ProjectCardProps) {
+export function ProjectCard({ project, variant }: ProjectCardProps) {
   return (
-    <article className={`project-card project-card--${variant}`}>
+    <article id={project.anchorId} className={`plate-card plate-card--${variant}`}>
       <ProjectVisual project={project} />
-      <div className="project-card__body">
-        <div className="project-card__topline">
-          <span className="project-card__category">
-            {project.category} · {project.context}
-          </span>
-          <span className="project-card__status">
-            <i aria-hidden="true" /> {project.status}
-          </span>
+
+      <div className="plate-card__body">
+        <div className="plate-card__head">
+          <h3>{project.name}</h3>
+          <span className="plate-card__status">{project.status}</span>
         </div>
 
-        <h3>{project.name}</h3>
-        <p className="project-card__description">{project.description}</p>
-        <p className="project-card__note">{project.technicalNote}</p>
+        <p className="plate-card__context">
+          {project.category} · {project.context}
+        </p>
 
-        <ul className="project-highlights" aria-label={`Destaques de ${project.name}`}>
-          {project.highlights.map((highlight) => (
-            <li key={highlight}>
-              <Icon name="check" size={14} /> {highlight}
-            </li>
+        <p className="plate-card__description">{project.description}</p>
+
+        {variant === 'featured' ? (
+          <details className="spec-disclosure">
+            <summary>
+              <span>Especificação técnica</span>
+              <Icon name="chevronDown" size={16} className="spec-disclosure__chevron" />
+            </summary>
+            <div className="spec-disclosure__content">
+              <p>{project.technicalNote}</p>
+              <ul className="spec-highlights">
+                {project.highlights.map((item) => (
+                  <li key={item}>
+                    <Icon name="check" size={14} />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </details>
+        ) : null}
+
+        <ul className="plate-tags" aria-label={`Tecnologias usadas em ${project.name}`}>
+          {project.technologies.map((tech) => (
+            <li key={tech}>{tech}</li>
           ))}
         </ul>
 
-        <div className="project-card__footer">
-          <div className="tag-list" aria-label={`Tecnologias de ${project.name}`}>
-            {project.technologies.map((technology) => (
-              <span className="tag" key={technology}>
-                {technology}
-              </span>
-            ))}
-          </div>
+        <div className="plate-actions">
+          {project.demo ? (
+            <a
+              className="plate-btn plate-btn--primary"
+              href={project.demo}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span>{project.demoLabel ?? 'Abrir demo'}</span>
+              <Icon name="arrowUpRight" size={15} />
+              <span className="sr-only"> (abre em nova aba)</span>
+            </a>
+          ) : null}
 
-          <div className="project-links">
-            {project.demo && (
-              <a
-                className="project-link project-link--primary"
-                href={project.demo}
-                target="_blank"
-                rel="noreferrer"
-              >
-                {project.demoLabel ?? 'Abrir demo'}
-                <Icon name="arrowUpRight" size={15} />
-              </a>
-            )}
-            {project.repository ? (
-              <a
-                className="project-link"
-                href={project.repository}
-                target="_blank"
-                rel="noreferrer"
-              >
-                <Icon name="github" size={15} />
-                Ver código
-              </a>
-            ) : (
-              <span className="project-link project-link--private">
-                <Icon name="lock" size={14} />
-                Código privado
-              </span>
-            )}
-          </div>
+          {project.repository ? (
+            <a
+              className="plate-btn plate-btn--secondary"
+              href={project.repository}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Icon name="github" size={15} />
+              <span>Ver código</span>
+              <Icon name="arrowUpRight" size={14} />
+              <span className="sr-only"> (abre em nova aba)</span>
+            </a>
+          ) : (
+            <span className="plate-private-note">
+              <Icon name="lock" size={14} />
+              <span>Código privado</span>
+            </span>
+          )}
         </div>
       </div>
     </article>

@@ -1,45 +1,34 @@
-import { SectionIntro } from '../components/SectionIntro';
 import { ProjectCard } from '../components/ProjectCard';
-import { featuredProjects, experiments } from '../data/projects';
+import { SectionIntro } from '../components/SectionIntro';
+import { experiments, featuredProjects } from '../data/projects';
 
 export function Projects() {
   return (
-    <section
-      className="section-shell projects-section"
-      id="projetos"
-      aria-labelledby="projects-title"
-    >
+    <section className="sheet-section" id="projetos" aria-labelledby="projects-title">
       <SectionIntro
-        index="01"
-        eyebrow="entregas selecionadas"
         title="Projetos em destaque"
+        description="Quatro entregas principais cobrindo produto PWA offline-first, proxy serverless para API externa, backend híbrido em Docker e sistema institucional em PHP."
+        sheetCode="FIG. 02 · FIG. 05"
         titleId="projects-title"
-        description="Quatro sistemas que cobrem produto offline-first, integração segura de APIs, bancos relacionais e modelagem de domínio."
       />
-      <div className="projects-grid">
-        {featuredProjects.map((project, index) => (
-          <ProjectCard
-            key={project.name}
-            project={project}
-            variant={index === 0 ? 'hero' : index === 1 ? 'wide' : 'standard'}
-          />
+
+      <div className="featured-plates">
+        {featuredProjects.map((project) => (
+          <ProjectCard key={project.shortName} project={project} variant="featured" />
         ))}
       </div>
 
-      <div className="experiments-block">
-        <div className="experiments-block__heading">
-          <div>
-            <p className="eyebrow">outros recortes</p>
-            <h3>Visualizações, algoritmos e protótipos</h3>
-          </div>
-          <p>
-            Trabalhos mais enxutos para demonstrar algoritmos, estruturas de dados e
-            prototipagem de fluxo.
-          </p>
+      <div className="secondary-block">
+        <div className="secondary-block__head">
+          <h3>Outros recortes: visualizações, algoritmos e protótipos</h3>
+          <span className="sheet-code" aria-hidden="true">
+            FIG. 06 · FIG. 08
+          </span>
         </div>
-        <div className="experiments-list">
+
+        <div className="secondary-plates">
           {experiments.map((project) => (
-            <ProjectCard key={project.name} project={project} variant="experiment" />
+            <ProjectCard key={project.shortName} project={project} variant="secondary" />
           ))}
         </div>
       </div>
