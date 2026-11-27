@@ -2,33 +2,41 @@ export interface StackGroup {
   label: string;
   index: string;
   description: string;
+  usedIn: string;
   technologies: string[];
 }
 
 export const stackGroups: StackGroup[] = [
   {
     index: '01',
-    label: 'Interface',
-    description: 'Produtos e protótipos com foco em fluxo, clareza e responsividade.',
-    technologies: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'SCSS', 'HTML/CSS'],
+    label: 'Backend & Sistemas',
+    description:
+      'Regras de negócio, autenticação, rotas e manutenção de código em produção.',
+    usedIn: 'Sistema Apoio (UTFPR), Portfólio de Receitas e SGRIF',
+    technologies: ['PHP', 'Node.js', 'Express'],
   },
   {
     index: '02',
-    label: 'Backend',
-    description: 'APIs e sistemas de domínio com autenticação e regras de acesso.',
-    technologies: ['Node.js', 'Express', 'PHP', 'Java'],
+    label: 'Dados & Persistência',
+    description:
+      'Modelagem relacional, consultas parametrizadas, documentos e armazenamento offline.',
+    usedIn: 'Apoio (UTFPR), Receitas, SGRIF e Dice & Dragons',
+    technologies: ['PostgreSQL', 'MySQL', 'MongoDB', 'IndexedDB'],
   },
   {
     index: '03',
-    label: 'Dados',
-    description: 'Modelos relacionais, associações e consultas para sustentar os fluxos.',
-    technologies: ['PostgreSQL', 'MySQL', 'MongoDB', 'Sequelize', 'PDO'],
+    label: 'Frontend & Interfaces',
+    description:
+      'SPAs, PWAs e visualizações focadas em legibilidade, responsividade e fluxo.',
+    usedIn: 'Dice & Dragons, MolTox, Games2U e Fibonacci',
+    technologies: ['React', 'TypeScript', 'Vite', 'Next.js'],
   },
   {
     index: '04',
-    label: 'Fundamentos & entrega',
+    label: 'Infraestrutura & Base',
     description:
-      'Estruturas, documentação e ambientes reproduzíveis quando o projeto pede.',
-    technologies: ['C++', 'C', 'Docker', 'Maven', 'UML'],
+      'Ambientes reproduzíveis, testes automatizados e fundamentos de computação.',
+    usedIn: 'UTFPR, Dice & Dragons, Receitas e GrafoSUS',
+    technologies: ['Docker', 'Playwright', 'C'],
   },
 ];

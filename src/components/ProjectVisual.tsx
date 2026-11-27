@@ -1,14 +1,14 @@
 import { Icon } from './Icon';
-import type { ProjectVisual as ProjectVisualKind } from '../types/project';
+import type { Project } from '../types/project';
 
 interface ProjectVisualProps {
-  kind: ProjectVisualKind;
+  project: Project;
 }
 
 function WindowTop({ label }: { label: string }) {
   return (
     <div className="visual-window__top">
-      <span className="visual-window__dots">
+      <span className="visual-window__dots" aria-hidden="true">
         <i />
         <i />
         <i />
@@ -18,66 +18,53 @@ function WindowTop({ label }: { label: string }) {
   );
 }
 
-function CatalogVisual() {
+function ImageVisual({ project }: { project: Project }) {
   return (
-    <div className="project-visual project-visual--catalog">
-      <WindowTop label="games2u / catalog" />
-      <div className="catalog-visual__hero">
-        <span>DELIVERY DE BOARD GAMES</span>
-        <strong>
-          Escolha seu
-          <br />
-          próximo jogo.
-        </strong>
-        <small>aluguel · endereço · devolução</small>
-      </div>
-      <div className="catalog-visual__grid">
-        {['CATAN', 'DIXIT', 'UNO'].map((game, index) => (
-          <div className="catalog-visual__game" key={game}>
-            <span>0{index + 1}</span>
-            <strong>{game}</strong>
-            <small>
-              {index === 0 ? 'estratégia' : index === 1 ? 'party game' : 'cartas'}
-            </small>
-          </div>
-        ))}
-      </div>
-      <div className="visual-stamp">RENT / PLAY / RETURN</div>
+    <div className="project-visual project-visual--image">
+      <WindowTop label={project.previewUrlLabel ?? project.shortName} />
+      <img
+        className="project-visual__img"
+        src={project.previewImage}
+        alt={project.previewAlt ?? `Captura da interface do projeto ${project.name}`}
+        width={1280}
+        height={800}
+        loading="lazy"
+      />
     </div>
   );
 }
 
 function RelationsVisual() {
   return (
-    <div className="project-visual project-visual--relations">
-      <WindowTop label="portfolio / data model" />
+    <div className="project-visual project-visual--relations" aria-hidden="true">
+      <WindowTop label="receitas / modelo de dados" />
       <div className="relations-visual__canvas">
         <span className="relation-line relation-line--one" />
         <span className="relation-line relation-line--two" />
         <span className="relation-line relation-line--three" />
         <div className="relation-node relation-node--recipe">
-          <small>ENTITY</small>
+          <small>POSTGRESQL</small>
           <strong>Receita</strong>
-          <span>nome · descrição</span>
+          <span>título · categoria</span>
         </div>
         <div className="relation-node relation-node--student">
-          <small>ENTITY</small>
+          <small>AUTH / BCRYPT</small>
           <strong>Aluno</strong>
-          <span>perfil · acesso</span>
+          <span>sessão · papéis</span>
         </div>
         <div className="relation-node relation-node--skill">
-          <small>JOIN</small>
+          <small>RELAÇÃO N:N</small>
           <strong>Habilidade</strong>
           <span>nível 0—10</span>
         </div>
         <div className="relation-node relation-node--comment">
-          <small>DOCUMENT</small>
+          <small>MONGODB</small>
           <strong>Comentário</strong>
-          <span>MongoDB</span>
+          <span>documentos</span>
         </div>
       </div>
       <div className="visual-footer-note">
-        <Icon name="layers" size={14} /> PostgreSQL <span>+</span> MongoDB
+        <Icon name="layers" size={14} /> PostgreSQL <span>+</span> MongoDB · Docker
       </div>
     </div>
   );
@@ -85,17 +72,17 @@ function RelationsVisual() {
 
 function ReservationVisual() {
   const schedule = [
-    ['sala 02', '09:00', 'aula'],
-    ['lab redes', '13:30', 'reserva'],
-    ['sala EAD', '16:00', 'livre'],
+    ['Sala 02', '09:00', 'aula'],
+    ['Lab Redes', '13:30', 'reserva'],
+    ['Sala EAD', '16:00', 'livre'],
   ];
 
   return (
-    <div className="project-visual project-visual--reservation">
-      <WindowTop label="sgrif / reservas" />
+    <div className="project-visual project-visual--reservation" aria-hidden="true">
+      <WindowTop label="sgrif / reservas.php" />
       <div className="reservation-visual__heading">
-        <span>AGENDA · OUTUBRO</span>
-        <strong>Salas & equipamentos</strong>
+        <span>IFPR · JACAREZINHO</span>
+        <strong>Salas &amp; equipamentos</strong>
       </div>
       <div className="reservation-visual__table">
         <div className="reservation-visual__row reservation-visual__row--head">
@@ -115,99 +102,51 @@ function ReservationVisual() {
       </div>
       <div className="reservation-visual__legend">
         <span>
-          <i /> PDO / MySQL
+          <i /> PHP + PDO
         </span>
         <span>
-          <i /> CRUD
+          <i /> Controllers &amp; DAOs
         </span>
       </div>
     </div>
   );
 }
 
-function TreeVisual() {
+function GraphVisual() {
   return (
-    <div className="project-visual project-visual--tree">
-      <WindowTop label="abb / stdout" />
-      <div className="tree-visual__terminal">
-        <span className="terminal-muted">$ ./arvore</span>
-        <strong>========== MENU ==========</strong>
-        <span>1 — Inserir aluno</span>
-        <span>2 — Buscar aluno</span>
-        <span>3 — Listar alunos</span>
-      </div>
-      <div className="tree-visual__map">
-        <span className="tree-branch tree-branch--left" />
-        <span className="tree-branch tree-branch--right" />
-        <b className="tree-node tree-node--root">Maria</b>
-        <b className="tree-node tree-node--left">Ana</b>
-        <b className="tree-node tree-node--right">Pedro</b>
-      </div>
-      <span className="tree-visual__caption">in-order / height / search</span>
-    </div>
-  );
-}
-
-function ApiVisual() {
-  return (
-    <div className="project-visual project-visual--api">
-      <WindowTop label="people-api / requests" />
-      <div className="api-visual__terminal">
-        <span>
-          <b className="api-method api-method--get">GET</b> /pessoas
-        </span>
-        <span className="api-indent">?nome=ana&amp;page=1</span>
-        <span>
-          <b className="api-method api-method--post">POST</b> /pessoas
-        </span>
-        <span className="api-indent">{`{ nome, idade, descrição }`}</span>
-        <span className="api-ok">200 · paginated response</span>
+    <div className="project-visual project-visual--graph" aria-hidden="true">
+      <WindowTop label="grafosus / busca.c" />
+      <div className="graph-visual__body">
+        <div className="graph-visual__terminal">
+          <span className="terminal-muted">$ ./encaminhamento</span>
+          <strong>Rede SUS · Adjacência</strong>
+          <span>UBS Centro → UPA (4 km)</span>
+          <span>UPA → Hospital Reg. (12 km)</span>
+          <span className="api-ok">DFS / BFS · caminho encontrado</span>
+        </div>
+        <div className="graph-visual__nodes">
+          <span className="graph-node graph-node--a">UBS</span>
+          <span className="graph-node graph-node--b">UPA</span>
+          <span className="graph-node graph-node--c">Hosp</span>
+        </div>
       </div>
     </div>
   );
 }
 
-function ClassesVisual() {
-  return (
-    <div className="project-visual project-visual--classes">
-      <WindowTop label="hospital / domain" />
-      <div className="classes-visual__stack">
-        <div className="class-card class-card--base">
-          <small>BASE CLASS</small>
-          <strong>Pessoa</strong>
-          <span>nome · idade · CPF</span>
-        </div>
-        <div className="class-card class-card--child">
-          <small>EXTENDS</small>
-          <strong>Paciente</strong>
-          <span>tipo sanguíneo · doença</span>
-        </div>
-        <div className="class-card class-card--child class-card--second">
-          <small>EXTENDS</small>
-          <strong>Médico</strong>
-          <span>CRM · especialidade</span>
-        </div>
-      </div>
-      <div className="classes-visual__footer">
-        interface Listavel <span>·</span> exceptions
-      </div>
-    </div>
-  );
-}
+export function ProjectVisual({ project }: ProjectVisualProps) {
+  if (project.visual === 'image' && project.previewImage) {
+    return <ImageVisual project={project} />;
+  }
 
-export function ProjectVisual({ kind }: ProjectVisualProps) {
-  switch (kind) {
-    case 'catalog':
-      return <CatalogVisual />;
+  switch (project.visual) {
     case 'relations':
       return <RelationsVisual />;
     case 'reservation':
       return <ReservationVisual />;
-    case 'tree':
-      return <TreeVisual />;
-    case 'api':
-      return <ApiVisual />;
-    case 'classes':
-      return <ClassesVisual />;
+    case 'graph':
+      return <GraphVisual />;
+    default:
+      return <RelationsVisual />;
   }
 }

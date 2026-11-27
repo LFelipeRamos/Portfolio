@@ -1,27 +1,30 @@
 import { Icon } from '../components/Icon';
 import { SectionIntro } from '../components/SectionIntro';
 
-const principles = [
+const timeline = [
   {
-    number: '01',
-    title: 'Domínio antes da tela',
+    period: 'Atual',
+    role: 'Estagiário em Desenvolvimento de Sistemas',
+    place: 'DIPROSI / COGETI · UTFPR — Campus Cornélio Procópio',
     description:
-      'Requisitos, histórias e casos de uso aparecem quando o problema pede mais do que uma interface bonita.',
-    icon: 'layers' as const,
+      'Atuação no desenvolvimento e manutenção do Apoio, sistema institucional usado por diferentes setores da universidade. Trabalho diário com PHP, PostgreSQL e Docker, lidando com código existente, regras de negócio, investigação de problemas e evolução de funcionalidades.',
+    icon: 'briefcase' as const,
   },
   {
-    number: '02',
-    title: 'Dados como estrutura',
+    period: 'Em andamento',
+    role: 'Tecnologia em Análise e Desenvolvimento de Sistemas',
+    place: 'UTFPR — Campus Cornélio Procópio',
     description:
-      'Relações, permissões, filtros e consultas são parte do produto — não um detalhe escondido atrás da UI.',
+      'Graduação com foco em engenharia de software, estruturas de dados, bancos de dados e desenvolvimento web full-stack.',
+    icon: 'graduation' as const,
+  },
+  {
+    period: 'Concluído',
+    role: 'Técnico em Informática',
+    place: 'IFPR — Campus Jacarezinho',
+    description:
+      'Base prática em lógica, bancos relacionais e desenvolvimento web — origem de sistemas acadêmicos como o SGRIF.',
     icon: 'code' as const,
-  },
-  {
-    number: '03',
-    title: 'Fundamentos visíveis',
-    description:
-      'Árvores, classes, interfaces e recursão também fazem parte do repertório que sustenta soluções maiores.',
-    icon: 'tree' as const,
   },
 ];
 
@@ -29,40 +32,45 @@ export function About() {
   return (
     <section
       className="section-shell about-section"
-      id="sobre"
+      id="experiencia"
       aria-labelledby="about-title"
     >
       <SectionIntro
         index="02"
-        eyebrow="o fio condutor"
-        title="O código público conta uma história"
+        eyebrow="trajetória"
+        title="Experiência e formação"
+        titleId="about-title"
       />
       <div className="about-grid">
         <div className="about-copy">
-          <h2 id="about-title">Entre produto, dados e fundamentos.</h2>
           <p>
-            Meu trabalho público transita entre sistemas web que representam processos
-            reais e exercícios que tornam os fundamentos explícitos. Há uma jornada de
-            aluguel pensada com requisitos e UML, uma aplicação full-stack que conecta
-            permissões e dois bancos, um sistema de reservas em PHP e uma árvore binária
-            escrita em C++.
+            Sou graduando em ADS na UTFPR e atuo na Divisão de Projetos e Sistemas
+            (DIPROSI/COGETI), mantendo e evoluindo software institucional em produção com
+            PHP, PostgreSQL e Docker.
           </p>
           <p>
-            O ponto em comum é a tentativa de deixar o problema legível: entender as
-            entidades, explicitar os fluxos e escolher uma implementação que possa evoluir
-            sem esconder sua lógica.
+            Fora do estágio, gosto de transformar ideias técnicas em aplicações que
+            qualquer pessoa consiga abrir e testar — de PWAs offline-first com suíte de
+            testes até integrações com APIs e visualizações de algoritmos.
+          </p>
+          <p>
+            Também venho explorando fluxos de trabalho assistidos por IA e infraestrutura
+            local para testar, validar e entregar software com mais consistência.
           </p>
         </div>
+
         <div className="principles-list">
-          {principles.map((principle) => (
-            <article className="principle" key={principle.number}>
-              <span className="principle__number">{principle.number}</span>
+          {timeline.map((item) => (
+            <article className="principle" key={item.role}>
               <span className="principle__icon">
-                <Icon name={principle.icon} size={18} />
+                <Icon name={item.icon} size={18} />
               </span>
               <div>
-                <h3>{principle.title}</h3>
-                <p>{principle.description}</p>
+                <p className="principle__meta">
+                  <span>{item.period}</span> · {item.place}
+                </p>
+                <h3>{item.role}</h3>
+                <p>{item.description}</p>
               </div>
             </article>
           ))}

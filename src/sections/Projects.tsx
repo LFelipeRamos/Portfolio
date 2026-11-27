@@ -11,10 +11,10 @@ export function Projects() {
     >
       <SectionIntro
         index="01"
-        eyebrow="seleção pública"
-        title="Projetos que mostram como eu penso"
+        eyebrow="entregas selecionadas"
+        title="Projetos em destaque"
         titleId="projects-title"
-        description="Quatro recortes diferentes do mesmo impulso: entender o domínio, organizar a complexidade e construir algo que possa ser usado ou estudado."
+        description="Quatro sistemas que cobrem produto offline-first, integração segura de APIs, bancos relacionais e modelagem de domínio."
       />
       <div className="projects-grid">
         {featuredProjects.map((project, index) => (
@@ -30,11 +30,11 @@ export function Projects() {
         <div className="experiments-block__heading">
           <div>
             <p className="eyebrow">outros recortes</p>
-            <h3>Experimentos que completam o mapa</h3>
+            <h3>Visualizações, algoritmos e protótipos</h3>
           </div>
           <p>
-            Exercícios menores, mas úteis para enxergar APIs, orientação a objetos e
-            decisões de modelagem.
+            Trabalhos mais enxutos para demonstrar algoritmos, estruturas de dados e
+            prototipagem de fluxo.
           </p>
         </div>
         <div className="experiments-list">
