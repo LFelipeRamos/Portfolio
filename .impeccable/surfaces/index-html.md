@@ -7,7 +7,7 @@ related_targets: []
 
 # Surface Brief: Portfolio (`index.html`)
 
-- **Scope:** Single-page personal developer portfolio (`https://lframosportifolio.pages.dev`)
+- **Scope:** Single-page personal developer portfolio (`https://lframosportfolio.pages.dev`)
 - **Visitor mode:** Experience
 - **Audience & job:** Technical recruiters (20s scan) and engineering managers/developers verifying real shipped apps, UTFPR production work (`Sistema Apoio`), and reaching Luiz Felipe Ramos directly.
 - **Constraints:** Include `public/avatar.jpg` visibly in the Hero; default to dark theme (`data-theme="dark"`) with persistent light/dark toggle; preserve all factual metadata, private-code honesty (`Dice & Dragons`, `Fibonacci Interativo`), group-prototype attribution (`Games2U`), `Atual`/`Em andamento`/`Concluído` timeline labels, no fabricated CV or metrics, WCAG AA in both themes, >=44px mobile touch targets, matching DOM/visual tab order.

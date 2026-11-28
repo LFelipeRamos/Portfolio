@@ -14,7 +14,7 @@ web
 
 ## Product Purpose
 
-A personal general-showcase developer portfolio (`https://lframosportifolio.pages.dev`) presenting Luiz Felipe Ramos's engineering work — bridging real institutional production systems at UTFPR with independent shipped web applications, backend services, and computer science fundamentals — so visitors can verify his work firsthand and reach out directly.
+A personal general-showcase developer portfolio (`https://lframosportfolio.pages.dev`) presenting Luiz Felipe Ramos's engineering work — bridging real institutional production systems at UTFPR with independent shipped web applications, backend services, and computer science fundamentals — so visitors can verify his work firsthand and reach out directly.
 
 ## Positioning
 
@@ -22,7 +22,7 @@ Unlike student portfolios filled only with tutorial clones or unverified claims,
 
 ## Operating Context
 
-- Deployed as a static Vite + React 19 + TypeScript build on Cloudflare Pages (`https://lframosportifolio.pages.dev`), backed by the public repository `LFelipeRamos/Portfolio`.
+- Deployed as a static Vite + React 19 + TypeScript build on Cloudflare Pages (`https://lframosportfolio.pages.dev`), backed by the public repository `LFelipeRamos/Portfolio`.
 - Viewed on desktop browsers (office daytime light and developer dark environments) and mobile phones (`390×844` one-handed browsing from LinkedIn/WhatsApp links).
 - Written in Brazilian Portuguese (`pt-BR`), preserving authentic technical terminology.
 
