@@ -4,56 +4,53 @@ import type { Project } from '../types/project';
 
 interface ProjectCardProps {
   project: Project;
-  variant: 'featured' | 'secondary';
 }
 
-export function ProjectCard({ project, variant }: ProjectCardProps) {
+export function ProjectCard({ project }: ProjectCardProps) {
   return (
-    <article id={project.anchorId} className={`plate-card plate-card--${variant}`}>
+    <article id={project.anchorId} className="project-card">
       <ProjectVisual project={project} />
 
-      <div className="plate-card__body">
-        <div className="plate-card__head">
+      <div className="project-card__body">
+        <div className="project-card__head">
           <h3>{project.name}</h3>
-          <span className="plate-card__status">{project.status}</span>
+          <span className="status-label">{project.status}</span>
         </div>
 
-        <p className="plate-card__context">
+        <p className="project-card__meta">
           {project.category} · {project.context}
         </p>
 
-        <p className="plate-card__description">{project.description}</p>
+        <p className="project-card__desc">{project.description}</p>
 
-        {variant === 'featured' ? (
-          <details className="spec-disclosure">
-            <summary>
-              <span>Especificação técnica</span>
-              <Icon name="chevronDown" size={16} className="spec-disclosure__chevron" />
-            </summary>
-            <div className="spec-disclosure__content">
-              <p>{project.technicalNote}</p>
-              <ul className="spec-highlights">
-                {project.highlights.map((item) => (
-                  <li key={item}>
-                    <Icon name="check" size={14} />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </details>
-        ) : null}
+        <details className="tech-details">
+          <summary>
+            <span>Detalhes técnicos</span>
+            <Icon name="chevronDown" size={16} className="tech-details__chevron" />
+          </summary>
+          <div className="tech-details__body">
+            <p>{project.technicalNote}</p>
+            <ul className="tech-details__highlights">
+              {project.highlights.map((item) => (
+                <li key={item}>
+                  <Icon name="check" size={14} />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </details>
 
-        <ul className="plate-tags" aria-label={`Tecnologias usadas em ${project.name}`}>
+        <ul className="tag-list" aria-label={`Tecnologias em ${project.name}`}>
           {project.technologies.map((tech) => (
             <li key={tech}>{tech}</li>
           ))}
         </ul>
 
-        <div className="plate-actions">
+        <div className="project-card__actions">
           {project.demo ? (
             <a
-              className="plate-btn plate-btn--primary"
+              className="btn btn--primary btn--sm"
               href={project.demo}
               target="_blank"
               rel="noreferrer"
@@ -66,7 +63,7 @@ export function ProjectCard({ project, variant }: ProjectCardProps) {
 
           {project.repository ? (
             <a
-              className="plate-btn plate-btn--secondary"
+              className="btn btn--ghost btn--sm"
               href={project.repository}
               target="_blank"
               rel="noreferrer"
@@ -77,7 +74,7 @@ export function ProjectCard({ project, variant }: ProjectCardProps) {
               <span className="sr-only"> (abre em nova aba)</span>
             </a>
           ) : (
-            <span className="plate-private-note">
+            <span className="private-note">
               <Icon name="lock" size={14} />
               <span>Código privado</span>
             </span>

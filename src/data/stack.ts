@@ -20,8 +20,8 @@ export const stackGroups: StackGroup[] = [
     technologies: ['PHP', 'Node.js', 'Express'],
     proofLinks: [
       { label: 'Sistema Apoio (UTFPR)', href: '#experiencia' },
-      { label: 'Portfólio de Receitas', href: '#fig-receitas' },
-      { label: 'SGRIF', href: '#fig-sgrif' },
+      { label: 'Portfólio de Receitas', href: '#receitas' },
+      { label: 'SGRIF', href: '#sgrif' },
     ],
   },
   {
@@ -32,9 +32,9 @@ export const stackGroups: StackGroup[] = [
     technologies: ['PostgreSQL', 'MySQL', 'MongoDB', 'IndexedDB'],
     proofLinks: [
       { label: 'Sistema Apoio', href: '#experiencia' },
-      { label: 'Receitas', href: '#fig-receitas' },
-      { label: 'SGRIF', href: '#fig-sgrif' },
-      { label: 'Dice & Dragons', href: '#fig-dice-dragons' },
+      { label: 'Receitas', href: '#receitas' },
+      { label: 'SGRIF', href: '#sgrif' },
+      { label: 'Dice & Dragons', href: '#dice-dragons' },
     ],
   },
   {
@@ -44,10 +44,10 @@ export const stackGroups: StackGroup[] = [
       'SPAs, PWAs e visualizações didáticas com foco em legibilidade, responsividade e controle de estado.',
     technologies: ['React', 'TypeScript', 'Vite', 'Next.js'],
     proofLinks: [
-      { label: 'Dice & Dragons', href: '#fig-dice-dragons' },
-      { label: 'MolTox', href: '#fig-moltox' },
-      { label: 'Fibonacci', href: '#fig-fibonacci' },
-      { label: 'Games2U', href: '#fig-games2u' },
+      { label: 'Dice & Dragons', href: '#dice-dragons' },
+      { label: 'MolTox', href: '#moltox' },
+      { label: 'Fibonacci', href: '#fibonacci' },
+      { label: 'Games2U', href: '#games2u' },
     ],
   },
   {
@@ -58,9 +58,9 @@ export const stackGroups: StackGroup[] = [
     technologies: ['Docker', 'Vitest', 'Playwright', 'C'],
     proofLinks: [
       { label: 'UTFPR (Apoio)', href: '#experiencia' },
-      { label: 'Dice & Dragons', href: '#fig-dice-dragons' },
-      { label: 'Receitas', href: '#fig-receitas' },
-      { label: 'GrafoSUS', href: '#fig-grafosus' },
+      { label: 'Dice & Dragons', href: '#dice-dragons' },
+      { label: 'Receitas', href: '#receitas' },
+      { label: 'GrafoSUS', href: '#grafosus' },
     ],
   },
 ];

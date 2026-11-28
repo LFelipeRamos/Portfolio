@@ -5,19 +5,16 @@ export type Theme = 'dark' | 'light';
 const THEME_KEY = 'portfolio-theme';
 
 function getInitialTheme(): Theme {
-  let storedTheme: string | null = null;
-
   try {
-    storedTheme = window.localStorage.getItem(THEME_KEY);
+    const storedTheme = window.localStorage.getItem(THEME_KEY);
+    if (storedTheme === 'dark' || storedTheme === 'light') {
+      return storedTheme;
+    }
   } catch {
-    // Ambientes com storage bloqueado seguem a preferência do sistema.
+    // Ambientes com storage bloqueado mantêm o tema escuro padrão.
   }
 
-  if (storedTheme === 'dark' || storedTheme === 'light') {
-    return storedTheme;
-  }
-
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  return 'dark';
 }
 
 export function useTheme() {
@@ -28,7 +25,7 @@ export function useTheme() {
 
     document
       .querySelector('meta[name="theme-color"]')
-      ?.setAttribute('content', theme === 'dark' ? '#101318' : '#f5f6f7');
+      ?.setAttribute('content', theme === 'dark' ? '#121316' : '#faf8f5');
 
     try {
       window.localStorage.setItem(THEME_KEY, theme);

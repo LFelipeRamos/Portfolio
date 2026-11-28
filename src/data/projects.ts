@@ -2,17 +2,16 @@ import type { Project } from '../types/project';
 
 export const featuredProjects: Project[] = [
   {
-    figure: 'FIG. 02',
-    anchorId: 'fig-dice-dragons',
+    anchorId: 'dice-dragons',
     name: 'Dice & Dragons',
     shortName: 'dice-dragons',
     context: 'Projeto pessoal · 2026',
     category: 'PWA offline-first',
-    status: 'app publicado',
+    status: 'App publicado',
     description:
-      'Aplicação offline-first para criação de fichas e consulta de regras de D&D 5e (edições 2014 e 2024), projetada para abrir rápido e operar sem depender de servidor.',
+      'Aplicação offline-first para criação de fichas e consulta de regras de D&D 5e (edições 2014 e 2024), projetada para abrir rápido e operar sem servidor.',
     technicalNote:
-      'Construído em React 19, TypeScript e Vite com persistência local via IndexedDB (Dexie), catálogo fatiado em chunks versionados, tradução PT-BR e suíte automatizada com Vitest e Playwright.',
+      'Construído em React 19, TypeScript e Vite com persistência local via IndexedDB (Dexie), catálogo fatiado em chunks versionados, tradução PT-BR e suíte Vitest + Playwright.',
     demo: 'https://dice-dragons.vercel.app',
     demoLabel: 'Abrir app',
     previewImage: './previews/dices-dragons.jpg',
@@ -23,13 +22,12 @@ export const featuredProjects: Project[] = [
     highlights: ['offline-first', 'catálogo em chunks', 'Vitest + Playwright'],
   },
   {
-    figure: 'FIG. 03',
-    anchorId: 'fig-moltox',
+    anchorId: 'moltox',
     name: 'MolTox',
     shortName: 'moltox',
     context: 'UTFPR · em parceria · 2026',
     category: 'Full-stack & proxy REST',
-    status: 'demo publicada',
+    status: 'Demo publicada',
     description:
       'Aplicação web que consulta compostos farmacêuticos similares e reúne artigos e pesquisas relacionadas a partir da API Cure Cancer With AI.',
     technicalNote:
@@ -45,8 +43,7 @@ export const featuredProjects: Project[] = [
     highlights: ['proxy sem expor chave', 'busca farmacêutica', 'CORS resolvido'],
   },
   {
-    figure: 'FIG. 04',
-    anchorId: 'fig-receitas',
+    anchorId: 'receitas',
     name: 'Portfólio de Receitas',
     shortName: 'receitas',
     context: 'UTFPR · Backend',
@@ -62,13 +59,12 @@ export const featuredProjects: Project[] = [
     highlights: ['sessão + papéis', 'PostgreSQL + MongoDB', 'relatório de habilidades'],
   },
   {
-    figure: 'FIG. 05',
-    anchorId: 'fig-sgrif',
+    anchorId: 'sgrif',
     name: 'SGRIF',
     shortName: 'sgrif',
     context: 'IFPR Campus Jacarezinho',
     category: 'Sistema de domínio',
-    status: 'código público',
+    status: 'Código público',
     description:
       'Sistema de reservas de salas, inventário de equipamentos por espaço e registro de ocorrências desenvolvido para o IFPR Campus Jacarezinho.',
     technicalNote:
@@ -82,17 +78,15 @@ export const featuredProjects: Project[] = [
 
 export const experiments: Project[] = [
   {
-    figure: 'FIG. 06',
-    anchorId: 'fig-fibonacci',
+    anchorId: 'fibonacci',
     name: 'Fibonacci Interativo',
     shortName: 'fibonacci',
     context: 'UTFPR · com Iandê Richalski · 2026',
     category: 'Visualização & algoritmos',
-    status: 'publicado',
+    status: 'Publicado',
     description:
-      'Página interativa que compara recursão simples (árvore de chamadas repetidas) e programação dinâmica (tabela e espiral de Fibonacci) passo a passo.',
-    technicalNote:
-      'HTML, CSS e JavaScript puros sem dependências externas, publicado na Cloudflare Pages.',
+      'Página interativa que compara recursão simples e programação dinâmica (tabela e espiral de Fibonacci) passo a passo, sem dependências externas.',
+    technicalNote: 'HTML, CSS e JavaScript puros publicados na Cloudflare Pages.',
     demo: 'https://fibonacci-interativo.pages.dev/',
     demoLabel: 'Abrir página',
     previewImage: './previews/fibonacci.jpg',
@@ -104,34 +98,32 @@ export const experiments: Project[] = [
     highlights: ['recursão vs. DP', 'espiral interativa', 'zero dependências'],
   },
   {
-    figure: 'FIG. 07',
-    anchorId: 'fig-grafosus',
+    anchorId: 'grafosus',
     name: 'GrafoSUS',
     shortName: 'grafosus',
     context: 'UTFPR · Estruturas de Dados · 2026',
     category: 'Estruturas de dados em C',
-    status: 'código público',
+    status: 'Código público',
     description:
       'Simulação em C de rede de encaminhamento de pacientes entre unidades de saúde com grafo direcionado ponderado, DFS com backtracking e BFS.',
     technicalNote:
-      'Listas de adjacência, escolha interativa da unidade de origem e exibição dos caminhos percorridos entre UBS, UPA e hospitais.',
+      'Listas de adjacência, escolha interativa da unidade de origem e exibição dos caminhos percorridos.',
     repository: 'https://github.com/LFelipeRamos/GrafoSUS',
     technologies: ['C', 'Grafos', 'DFS / BFS'],
     visual: 'graph',
     highlights: ['listas de adjacência', 'DFS + backtracking', 'BFS com fila'],
   },
   {
-    figure: 'FIG. 08',
-    anchorId: 'fig-games2u',
+    anchorId: 'games2u',
     name: 'Games2U',
     shortName: 'games2u',
     context: 'UTFPR · equipe de 4 · protótipo',
     category: 'Protótipo acadêmico',
-    status: 'demo publicada',
+    status: 'Demo publicada',
     description:
-      'Protótipo em equipe de plataforma de aluguel de jogos de tabuleiro com catálogo, cálculo por período, endereço, checkout simulado e documentação UML.',
+      'Protótipo em grupo de plataforma de aluguel de jogos de tabuleiro com catálogo, cálculo por período, checkout simulado e documentação UML.',
     technicalNote:
-      'Projeto acadêmico desenvolvido em grupo de quatro integrantes utilizando Next.js, TypeScript e SCSS.',
+      'Projeto acadêmico desenvolvido por quatro integrantes em Next.js, TypeScript e SCSS.',
     repository: 'https://github.com/LFelipeRamos/Games2U',
     demo: 'https://games2you.vercel.app',
     demoLabel: 'Abrir protótipo',

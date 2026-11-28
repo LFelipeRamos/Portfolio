@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f5f6f7" />
+    <meta name="theme-color" content="#121316" />
     <meta
       name="description"
-      content="Portfólio técnico de Luiz Felipe Ramos — desenvolvedor web e estagiário em Sistemas na UTFPR (DIPROSI/COGETI). Sistema Apoio em produção e aplicações em React, TypeScript, PHP, PostgreSQL e Docker."
+      content="Portfólio de Luiz Felipe Ramos — desenvolvedor web e estagiário em Sistemas na UTFPR (DIPROSI/COGETI). Sistema Apoio em produção e aplicações em React, TypeScript, PHP, PostgreSQL e Docker."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://lframosportifolio.pages.dev/" />
@@ -16,7 +16,7 @@
     />
     <meta
       property="og:description"
-      content="Pranchas técnicas de projetos em produção, PWAs offline-first, APIs, modelagem de dados e visualização de algoritmos."
+      content="Projetos em produção, PWAs offline-first, APIs, modelagem de dados e visualização de algoritmos."
     />
     <meta
       property="og:image"
@@ -29,7 +29,7 @@
     />
     <meta
       name="twitter:description"
-      content="Pranchas técnicas de projetos em produção, PWAs offline-first, APIs, modelagem de dados e visualização de algoritmos."
+      content="Projetos em produção, PWAs offline-first, APIs, modelagem de dados e visualização de algoritmos."
     />
     <meta
       name="twitter:image"
@@ -41,17 +41,14 @@
       (() => {
         try {
           const storedTheme = localStorage.getItem('portfolio-theme');
-          const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches
-            ? 'dark'
-            : 'light';
           const theme =
-            storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : systemTheme;
+            storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : 'dark';
           document.documentElement.dataset.theme = theme;
           document
             .querySelector('meta[name="theme-color"]')
-            ?.setAttribute('content', theme === 'dark' ? '#101318' : '#f5f6f7');
+            ?.setAttribute('content', theme === 'dark' ? '#121316' : '#faf8f5');
         } catch {
-          document.documentElement.dataset.theme = 'light';
+          document.documentElement.dataset.theme = 'dark';
         }
       })();
     </script>

@@ -39,7 +39,7 @@ Unlike student portfolios filled only with tutorial clones or unverified claims,
 
 - **Owner:** Luiz Felipe Fernandes Ramos (`LFelipeRamos`) — Graduando em Análise e Desenvolvimento de Sistemas (UTFPR — Campus Cornélio Procópio), Estagiário em Desenvolvimento de Sistemas (DIPROSI/COGETI — UTFPR), Técnico em Informática (IFPR — Campus Jacarezinho).
 - **Voice:** Direct, honest, grounded in concrete engineering tradeoffs and real deliverables; zero hype or inflated marketing claims.
-- **Confirmed aesthetic direction constraint (user-selected):** Authorial technical-editorial direction — no generic dark-purple/neon AI-template clichés, no decorative corner glow/grid slop, strong contrast in both dark and light modes, letting the real projects lead the experience.
+- **Confirmed aesthetic direction constraint (user-selected):** Modern, calm, unexaggerated developer portfolio inspired by the human presence of `una.im` and the restrained craft of `rauno.me` — featuring the owner's GitHub portrait (`public/avatar.jpg`) in the Hero, defaulting to matte dark mode with a light-mode toggle, sized honestly for the current set of projects without padded cards or stiff technical-document borders.
 
 ## Evidence on Hand
 
@@ -54,6 +54,8 @@ Unlike student portfolios filled only with tutorial clones or unverified claims,
   - `GrafoSUS`: `https://github.com/LFelipeRamos/GrafoSUS` (C, weighted directed graphs, DFS + backtracking, BFS)
 - **Production institutional work (internal/private):**
   - `Sistema Apoio` — UTFPR DIPROSI/COGETI (PHP, PostgreSQL, Docker, multi-department institutional operations; no public URL or screenshots).
+- **Profile photo (user-requested):**
+  - GitHub avatar of `LFelipeRamos`: `public/avatar.jpg` (460×460, fetched from `https://avatars.githubusercontent.com/u/142407961?v=4`) — must be included visibly in the portfolio hero/identity area.
 - **Direct contact channels:**
   - Email: `lframoscontato@gmail.com`
   - LinkedIn: `https://www.linkedin.com/in/luizfelipefernanderamos/`

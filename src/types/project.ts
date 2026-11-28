@@ -1,7 +1,6 @@
 export type ProjectVisualKind = 'image' | 'relations' | 'reservation' | 'graph';
 
 export interface Project {
-  figure: string;
   anchorId: string;
   name: string;
   shortName: string;

@@ -14,17 +14,15 @@ export default function App() {
   const activeSection = useActiveSection(SECTION_IDS);
 
   return (
-    <div className="folio-outer">
-      <div className="folio-sheet">
-        <Header theme={theme} onToggleTheme={toggleTheme} activeSection={activeSection} />
-        <main id="conteudo">
-          <Hero />
-          <Projects />
-          <About />
-          <Stack />
-        </main>
-        <ContactFooter />
-      </div>
+    <div className="site-shell">
+      <Header theme={theme} onToggleTheme={toggleTheme} activeSection={activeSection} />
+      <main id="conteudo">
+        <Hero />
+        <Projects />
+        <About />
+        <Stack />
+      </main>
+      <ContactFooter />
     </div>
   );
 }

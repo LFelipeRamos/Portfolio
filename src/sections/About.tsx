@@ -30,68 +30,72 @@ const timeline = [
 
 export function About() {
   return (
-    <section className="sheet-section" id="experiencia" aria-labelledby="about-title">
-      <SectionIntro
-        title="Experiência e formação"
-        description="Da manutenção diária de software institucional em produção na UTFPR à construção independente de aplicações publicadas."
-        sheetCode="ESPECIFICAÇÃO · HISTÓRICO"
-        titleId="about-title"
-      />
+    <section
+      className="section-block section-block--tinted"
+      id="experiencia"
+      aria-labelledby="about-title"
+    >
+      <div className="container">
+        <SectionIntro
+          title="Experiência e formação"
+          description="Manutenção diária de software institucional em produção na UTFPR combinada à criação de aplicações web próprias."
+          titleId="about-title"
+        />
 
-      <div className="trajectory-grid">
-        <aside className="production-dossier" aria-label="Atuação em produção na UTFPR">
-          <div className="production-dossier__bar">
-            <span>SISTEMA EM PRODUÇÃO · UTFPR</span>
-            <span className="production-dossier__state">ATIVO</span>
+        <div className="about-layout">
+          <aside className="production-card" aria-label="Atuação em produção na UTFPR">
+            <div className="production-card__head">
+              <h3>Sistema Apoio (DIPROSI / COGETI)</h3>
+              <span className="production-card__status">
+                <span className="status-dot" aria-hidden="true" />
+                <span>Em produção</span>
+              </span>
+            </div>
+            <p>
+              Na Divisão de Projetos e Sistemas (DIPROSI), ligada à Coordenadoria de
+              Gestão de Tecnologia da Informação (COGETI), trabalho diretamente na
+              evolução do <strong>Apoio</strong>, software interno usado por diferentes
+              setores do campus.
+            </p>
+            <dl className="production-specs">
+              <div>
+                <dt>Stack diária</dt>
+                <dd>PHP · PostgreSQL · Docker</dd>
+              </div>
+              <div>
+                <dt>Atuação real</dt>
+                <dd>
+                  Manutenção de código legado, regras de negócio, investigação de bugs e
+                  evolução de módulos.
+                </dd>
+              </div>
+              <div>
+                <dt>Fora do estágio</dt>
+                <dd>
+                  Transformo ideias técnicas em apps testáveis: PWAs offline-first, APIs e
+                  visualização de algoritmos.
+                </dd>
+              </div>
+            </dl>
+          </aside>
+
+          <div className="timeline-list">
+            {timeline.map((item) => (
+              <article className="timeline-item" key={item.role}>
+                <div className="timeline-item__icon">
+                  <Icon name={item.icon} size={18} />
+                </div>
+                <div className="timeline-item__body">
+                  <div className="timeline-item__head">
+                    <h3>{item.role}</h3>
+                    <span className="timeline-item__period">{item.period}</span>
+                  </div>
+                  <p className="timeline-item__place">{item.place}</p>
+                  <p className="timeline-item__desc">{item.description}</p>
+                </div>
+              </article>
+            ))}
           </div>
-
-          <h3>Sistema Apoio (DIPROSI / COGETI)</h3>
-          <p>
-            Na Divisão de Projetos e Sistemas (DIPROSI), ligada à Coordenadoria de Gestão
-            de Tecnologia da Informação (COGETI), trabalho diretamente na evolução do{' '}
-            <strong>Apoio</strong>, software interno que atende demandas reais de vários
-            setores do campus.
-          </p>
-
-          <dl className="dossier-specs">
-            <div>
-              <dt>Stack diária</dt>
-              <dd>PHP · PostgreSQL · Docker</dd>
-            </div>
-            <div>
-              <dt>Escopo real</dt>
-              <dd>
-                Manutenção de código legado, regras de negócio, investigação de bugs e
-                evolução de módulos.
-              </dd>
-            </div>
-            <div>
-              <dt>Complemento</dt>
-              <dd>
-                Fora do estágio, transformo problemas técnicos em apps testáveis: PWAs
-                offline-first, APIs e visualização de algoritmos.
-              </dd>
-            </div>
-          </dl>
-        </aside>
-
-        <div className="timeline-ledger">
-          {timeline.map((item) => (
-            <article className="timeline-row" key={item.role}>
-              <div className="timeline-row__marker">
-                <span className="timeline-row__icon">
-                  <Icon name={item.icon} size={17} />
-                </span>
-                <span className="timeline-row__period">{item.period}</span>
-              </div>
-
-              <div className="timeline-row__content">
-                <h3>{item.role}</h3>
-                <p className="timeline-row__place">{item.place}</p>
-                <p className="timeline-row__desc">{item.description}</p>
-              </div>
-            </article>
-          ))}
         </div>
       </div>
     </section>
