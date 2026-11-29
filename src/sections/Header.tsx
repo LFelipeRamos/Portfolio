@@ -1,9 +1,6 @@
 import { ThemeToggle } from '../components/ThemeToggle';
-import type { Theme } from '../hooks/useTheme';
 
 interface HeaderProps {
-  theme: Theme;
-  onToggleTheme: () => void;
   activeSection: string;
 }
 
@@ -14,7 +11,7 @@ const navItems = [
   { id: 'contato', label: 'Contato' },
 ] as const;
 
-export function Header({ theme, onToggleTheme, activeSection }: HeaderProps) {
+export function Header({ activeSection }: HeaderProps) {
   return (
     <header className="site-header">
       <div className="site-header__inner">
@@ -39,7 +36,7 @@ export function Header({ theme, onToggleTheme, activeSection }: HeaderProps) {
         </nav>
 
         <div className="site-header__actions">
-          <ThemeToggle theme={theme} onToggle={onToggleTheme} />
+          <ThemeToggle />
         </div>
       </div>
     </header>

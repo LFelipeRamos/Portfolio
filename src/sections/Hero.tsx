@@ -32,6 +32,9 @@ export function Hero() {
               <span>Ver projetos</span>
               <Icon name="arrowDown" size={16} />
             </a>
+            <a className="btn btn--ghost" href="./cv/">
+              Currículo
+            </a>
 
             <div className="hero-social" aria-label="Canais diretos">
               <a

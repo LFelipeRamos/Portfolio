@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#121316" />
+    <meta name="author" content="Luiz Felipe Fernandes Ramos" />
+    <meta
+      name="description"
+      content="Currículo de Luiz Felipe Fernandes Ramos, desenvolvedor web e estagiário de TI na UTFPR. Experiência com PHP, PostgreSQL e manutenção de sistemas institucionais."
+    />
+    <title>Luiz Felipe Fernandes Ramos | Currículo</title>
+    <link rel="canonical" href="https://lframosportfolio.pages.dev/cv/" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="stylesheet" href="../src/styles/fonts.css" />
+    <link rel="stylesheet" href="../src/styles/global.css" />
+    <link rel="stylesheet" href="./resume.css" />
+    <script>
+      try {
+        if (localStorage.getItem('portfolio-theme') === 'light') {
+          document.documentElement.dataset.theme = 'light';
+        }
+      } catch {
+        // Fall back to the default theme when storage is unavailable.
+      }
+    </script>
+  </head>
+  <body class="resume">
+    <a class="skip-link" href="#curriculo">Pular para o currículo</a>
+    <nav class="resume-nav" aria-label="Navegação do currículo">
+      <a href="../">Voltar ao portfólio</a>
+      <div class="resume-actions">
+        <div id="theme-control"></div>
+        <a class="btn btn--primary" href="./luiz-felipe-fernandes-ramos.pdf" download
+          >Baixar PDF</a
+        >
+      </div>
+    </nav>
+    <main id="curriculo" class="resume-body">
+      <header>
+        <h1>Luiz Felipe Fernandes Ramos</h1>
+        <p class="resume-role">Desenvolvedor web</p>
+        <p class="contact-line">
+          <span>Cornélio Procópio, PR</span>
+          <a href="mailto:lframoscontato@gmail.com">lframoscontato@gmail.com</a>
+        </p>
+        <ul class="profile-links" aria-label="Perfis profissionais">
+          <li>
+            <a href="https://lframosportfolio.pages.dev/">lframosportfolio.pages.dev</a>
+          </li>
+          <li><a href="https://github.com/LFelipeRamos">GitHub</a></li>
+          <li>
+            <a href="https://www.linkedin.com/in/luizfelipefernanderamos/">LinkedIn</a>
+          </li>
+          <li><a href="https://lattes.cnpq.br/6764003305289555">Lattes</a></li>
+        </ul>
+      </header>
+
+      <section aria-labelledby="experiencia">
+        <h2 id="experiencia">Experiência profissional</h2>
+        <h3>Estagiário de Tecnologia da Informação</h3>
+        <p class="entry-meta">
+          UTFPR · DIPROSI / COGETI · Cornélio Procópio · 2026 – atual
+        </p>
+        <ul class="duties">
+          <li>
+            Desenvolvo e mantenho funcionalidades do Sistema Apoio em PHP e PostgreSQL. O
+            sistema atende diferentes setores do campus.
+          </li>
+          <li>
+            Analiso regras de negócio, investigo falhas e testo as correções em aplicações
+            internas. Uso Docker Compose no ambiente de desenvolvimento e GitLab para
+            versionar as mudanças.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="projetos">
+        <h2 id="projetos">Projetos selecionados</h2>
+        <article>
+          <h3><a href="https://dice-dragons.vercel.app/">Dice &amp; Dragons</a></h3>
+          <p>
+            Aplicação em React e TypeScript para criar fichas de RPG e consultar regras
+            mesmo sem conexão. Os dados ficam no navegador com IndexedDB. Os testes usam
+            Vitest e Playwright.
+          </p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/LFelipeRamos/sgrif">SGRIF</a></h3>
+          <p>
+            Sistema de reserva de salas do IFPR Jacarezinho. Além das reservas, permite
+            consultar equipamentos por sala e registrar ocorrências. Desenvolvido em PHP e
+            MySQL, com consultas parametrizadas via PDO.
+          </p>
+        </article>
+      </section>
+
+      <section aria-labelledby="formacao">
+        <h2 id="formacao">Formação</h2>
+        <article>
+          <h3>Tecnologia em Análise e Desenvolvimento de Sistemas</h3>
+          <p class="entry-meta">
+            Universidade Tecnológica Federal do Paraná (UTFPR) · Cornélio Procópio · 2025
+            – atual
+          </p>
+        </article>
+        <article>
+          <h3>Técnico em Informática integrado ao Ensino Médio</h3>
+          <p class="entry-meta">
+            Instituto Federal do Paraná (IFPR) · Jacarezinho · 2021 – 2025
+          </p>
+        </article>
+      </section>
+
+      <section aria-labelledby="competencias">
+        <h2 id="competencias">Competências técnicas</h2>
+        <p>
+          <strong>Backend e dados</strong> · PHP, Node.js, Express, SQL, PostgreSQL, MySQL
+          e MongoDB.
+        </p>
+        <p>
+          <strong>Frontend, testes e ferramentas</strong> · React, TypeScript, Vitest,
+          Playwright, Docker Compose e GitLab.
+        </p>
+      </section>
+
+      <section aria-labelledby="producao">
+        <h2 id="producao">Produção acadêmica e extensão</h2>
+        <p>
+          Coautor de
+          <cite
+            >Sistema Web para Controle de Ensalamento do Instituto Federal do Paraná</cite
+          >, resumo publicado nos anais do XI SE²PIN (2023, p. 92).
+        </p>
+        <p>
+          Ministrei o minicurso
+          <cite>Introdução à prototipagem com o uso do Figma</cite> em 2022.
+        </p>
+      </section>
+    </main>
+    <script type="module" src="../src/resume-theme.tsx"></script>
+  </body>
+</html>
